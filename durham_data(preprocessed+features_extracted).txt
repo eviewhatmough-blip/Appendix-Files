@@ -1,0 +1,713 @@
+"TI"	"citation_count"	"year"	"n_authors"	"n_affiliations"	"abstract_length"	"title_length"	"keyword_count"	"has_funding"	"n_references"	"open_access"	"journal_clean"	"impact_factor"
+"Emerging conservation initiatives for lampreys: Research challenges and opportunities"	32	2021	8	11	2239	85	10	1	198	1	"journal of great lakes research"	2.4
+"Recommendations for building out mosquito-transmitted diseases in sub-Saharan Africa: the DELIVER mnemonic"	21	2021	12	12	1342	106	10	1	103	1	"philosophical transactions of the royal society bbiological sciences"	4.7
+"Interspecific competition between resident and wintering birds: experimental evidence and consequences of coexistence"	33	2021	5	11	2589	117	10	1	74	1	"ecology"	4.3
+"Antileishmanial Chemotherapy through Clemastine Fumarate Mediated Inhibition of the Leishmania Inositol Phosphorylceramide Synthase"	18	2021	18	26	1434	131	10	1	91	1	"acs infectious diseases"	3.8
+"The calcium transporter ANNEXIN1 mediates cold-induced calcium signaling and freezing tolerance in plants"	131	2021	13	13	1133	105	10	1	80	1	"embo journal"	8.2
+"More than one million barriers fragment Europe's rivers"	445	2020	51	59	1504	55	9	1	70	0	"nature"	48.5
+"Cellular localisation of structurally diverse diphenylacetylene fluorophores"	8	2020	12	18	1653	76	6	1	40	1	"organic and biomolecular chemistry"	2.7
+"Heat Stress Triggers Differential Protein Accumulation in the Extracellular Matrix of Sorghum Cell Suspension Cultures"	20	2020	5	5	1470	118	10	1	90	1	"proteomes"	3.6
+"The genetic landscape of crystallins in congenital cataract"	33	2020	9	14	2357	59	10	1	60	1	"orphanet journal of rare diseases"	3.5
+"Role of diversification rates and evolutionary history as a driver of plant naturalization success"	24	2021	12	17	1572	98	10	1	106	1	"new phytologist"	8.1
+"A network of transcriptional repressors modulates auxin responses"	53	2021	22	28	1726	65	10	1	56	1	"nature"	48.5
+"The role of risk perception and affect in predicting support for conservation policy under rapid ecosystem change"	6	2021	3	3	1138	113	4	1	48	1	"conservation science and practice"	2.8
+"Electrophysiological characterisation of atrial volume receptors using ex vivo models of isolated rat cardiac atria"	5	2020	5	5	2358	115	10	1	71	1	"experimental physiology"	2.8
+"FHOD-1 is the only formin in Caenorhabditis elegans that promotes striated muscle growth and Z-line organization in a cell autonomous manner"	9	2020	5	6	1282	140	10	1	62	1	"cytoskeleton"	1.6
+"The vitamin A ester retinyl propionate has a unique metabolic profile and higher retinoid-related bioactivity over retinol and retinyl palmitate in human skin models"	20	2021	14	14	1595	165	5	0	34	1	"experimental dermatology"	3.5
+"A meta-analysis of biological impacts of artificial light at night"	305	2021	5	7	1565	66	10	1	159	0	"nature ecology and evolution"	14.5
+"Endoplasmic reticulum stress causes insulin resistance by inhibiting delivery of newly synthesized insulin receptors to the cell surface"	38	2020	9	23	1287	136	10	1	216	1	"molecular biology of the cell"	2.7
+"Mass Drug Administration With High-Dose Ivermectin and Dihydroartemisinin-Piperaquine for Malaria Elimination in an Area of Low Transmission With High Coverage of Malaria Control Interventions: Protocol for the MASSIV Cluster Randomized Clinical Trial"	13	2020	18	20	1652	251	6	1	41	1	"jmir research protocols"	1.5
+"Role of Glutathione in Buffering Excess Intracellular Copper in Streptococcus pyogenes"	48	2020	10	15	2700	86	10	1	75	1	"mbio"	4.7
+"Multi-omics analysis of cellular pathways involved in different rapid growth stages of moso bamboo"	58	2020	8	16	1815	98	10	1	77	0	"tree physiology"	3.7
+"Opposing modulation of Cx26 gap junctions and hemichannels by CO2"	12	2021	7	7	2147	65	10	1	60	1	"journal of physiologylondon"	4.4
+"Contrasting Effects of Climate Change on Alpine Chamois"	17	2021	4	5	1950	55	10	0	94	1	"journal of wildlife management"	1.9
+"Old age is associated with decreased wealth in rural villages in Mtwara, Tanzania: findings from a cross-sectional survey"	7	2020	9	11	1896	121	0	1	19	1	"tropical medicine and international health"	2.3
+"Strong impacts of signal crayfish invasion on upland stream fish and invertebrate communities"	28	2021	3	5	2820	93	10	1	104	1	"freshwater biology"	2.7
+"A cohort study to identify risk factors forPlasmodium falciparuminfection in Burkinabe children: implications for other high burden high impact countries"	8	2020	15	17	2083	153	4	1	55	1	"malaria journal"	3
+"Three-dimensional data capture and analysis of intact eye lenses evidences emmetropia-associated changes in epithelial cell organization"	14	2020	9	9	1404	136	0	1	51	1	"scientific reports"	4.6
+"Desperately seeking stress: A pilot study of cortisol in archaeological tooth structures"	12	2021	3	3	1785	88	10	1	72	1	"american journal of physical anthropology"	2.4
+"HEARTBREAK Controls Post-translational Modification of INDEHISCENT to Regulate Fruit Morphology in Capsella"	10	2020	13	15	1634	107	8	1	42	1	"current biology"	7.3
+"microRNA27a-3p mediates reduction of the Wnt antagonist sFRP-1 in systemic sclerosis"	19	2021	5	5	1706	84	2	0	31	1	"epigenetics"	4.2
+"Climate-driven benthic invertebrate activity and biogeochemical functioning across the Barents Sea polar front"	33	2020	6	6	1571	110	10	1	122	1	"philosophical transactions of the royal society amathematical physical and engineering sciences"	2.4
+"An Unexpectedly Broad Thermal and Salinity-Tolerant Estuarine Methanogen Community"	5	2020	8	13	1404	82	9	1	45	1	"microorganisms"	4.1
+"Automated detection and classification of birdsong: An ensemble approach"	20	2020	4	4	1804	72	4	1	49	1	"ecological indicators"	6.9
+"Apoptotic blebs from Leishmania major-infected macrophages as a new approach for cutaneous leishmaniasis vaccination"	5	2020	7	9	1293	116	10	1	44	1	"microbial pathogenesis"	3.2
+"Volcanism and global plague pandemics: Towards an interdisciplinary synthesis"	6	2020	4	5	1296	77	10	0	110	1	"journal of historical geography"	0.7
+"Vesicle Transport in Plants: A Revised Phylogeny of SNARE Proteins"	16	2020	5	6	1577	66	10	1	119	1	"evolutionary bioinformatics"	2.3
+"Projecting the continental accumulation of alien species through to 2050"	462	2021	18	31	2030	72	10	1	49	1	"global change biology"	12
+"River connectivity restoration for upstream-migrating European river lamprey: The efficacy of two horizontally-mounted studded tile designs"	7	2020	5	6	1715	139	5	1	31	1	"river research and applications"	2.8
+"Source pools and disharmony of the world's island floras"	39	2021	14	21	2221	56	10	1	83	1	"ecography"	4.8
+"Towards understanding the multifaceted role ofSUMOylationin plant growth and development"	19	2021	3	3	957	88	10	0	83	1	"physiologia plantarum"	3.2
+"Capital-Income Breeding in Male Ungulates: Causes and Consequences of Strategy Differences Among Species"	18	2020	7	8	2142	104	10	1	88	1	"frontiers in ecology and evolution"	4.5
+"Wnt antagonist DKK-1 levels in systemic sclerosis are lower in skin but not in blood and are regulated by microRNA33a-3p"	24	2021	4	4	1512	120	10	0	31	1	"experimental dermatology"	3.5
+"Natural variation in autumn expression is the major adaptive determinant distinguishing Arabidopsis FLC haplotypes"	33	2020	13	13	1064	114	10	1	92	1	"elife"	4.2
+"Detection and time-tracking activation of a photosensitiser on live single colorectal cancer cells using Raman spectroscopy"	9	2020	6	12	1326	123	10	1	76	1	"analyst"	4.1
+"Energetic limits: Defining the bounds and trade-offs of successful energy management in a capital breeder"	10	2020	4	4	2360	105	10	1	84	1	"journal of animal ecology"	5.9
+"Assessment of Rusty Blackbird Habitat Occupancy in the Long Range Mountains of Newfoundland, Canada Using Forest Inventory Data"	2	2020	5	9	1526	127	10	1	74	1	"diversitybasel"	2.4
+"The Pathopharmacological Interplay between Vanadium and Iron in Parkinson's Disease Models"	11	2020	8	10	1457	90	10	1	65	1	"international journal of molecular sciences"	4.9
+"Bioengineering Novelin vitroCo-culture Models That Represent the Human Intestinal Mucosa With Improved Caco-2 Structure and Barrier Function"	70	2020	5	7	1945	140	10	1	53	1	"frontiers in bioengineering and biotechnology"	6.1
+"Germline TET2 loss of function causes childhood immunodeficiency and lymphoma"	67	2020	27	32	1519	77	10	1	60	1	"blood"	23.2
+"Zmo0994, a novel LEA-like protein fromZymomonas mobilis, increases multi-abiotic stress tolerance inEscherichia coli"	8	2020	7	7	1072	116	10	1	69	1	"biotechnology for biofuels"	8.1
+"Plant richness, turnover, and evolutionary diversity track gradients of stability and ecological opportunity in a megadiversity center"	30	2020	6	8	1717	134	10	1	85	1	"proceedings of the national academy of sciences of the united states of america"	11.1
+"Multiple routes to interspecific territoriality in sister species of North American perching birds"	23	2020	3	3	1372	98	10	1	67	1	"evolution"	2.6
+"Disentangling the relative roles of climate and land cover change in driving the long-term population trends of European migratory birds"	56	2020	6	9	1962	136	10	1	96	1	"diversity and distributions"	6
+"Distribution and morphology of sensory and autonomic fibres in the subendocardial plexus of the rat heart"	5	2021	4	4	1829	105	10	1	60	1	"journal of anatomy"	1.9
+"Worrying cadmium and lead levels in a commonly cultivated vegetable irrigated with river water in Zimbabwe"	1	2020	13	13	1562	106	3	0	38	1	"cogent biology"	1.8
+"Modelling geospatial distributions of the triatomine vectors of Trypanosoma cruzi in Latin America"	16	2020	5	5	3641	98	10	1	74	1	"plos neglected tropical diseases"	3.4
+"Rapid assessment of avian species richness and abundance using acoustic indices"	97	2020	5	6	2193	79	6	1	54	1	"ecological indicators"	6.9
+"Sea lamprey (Petromyzon marinus) transit of a ramp equipped with studded substrate: Implications for fish passage and invasive species control"	14	2020	5	5	1734	142	10	1	91	1	"ecological engineering"	4.1
+"The COVID-19 pandemic should not derail global vector control efforts"	16	2020	17	24	0	69	0	1	11	1	"plos neglected tropical diseases"	3.4
+"Measuring ventilation in different typologies of rural Gambian houses: a pilot experimental study"	16	2020	7	16	2195	97	2	1	30	1	"malaria journal"	3
+"Global vegetation patterns of the past 140,000 years"	66	2020	6	6	2238	52	10	1	66	1	"journal of biogeography"	3.6
+"Comparative physiological and root proteome analyses of two sorghum varieties responding to water limitation"	61	2020	6	6	1486	108	10	1	84	1	"scientific reports"	4.6
+"Cumulative Sport-Related Injuries and Longer Term Impact in Retired Male Elite- and Amateur-Level Rugby Code Athletes and Non-contact Athletes: A Retrospective Study"	38	2020	8	12	2701	165	10	1	40	1	"sports medicine"	9.4
+"Fast tyrosinase detection in early stage melanoma with nanomolar sensitivity using a naphthalimide-based fluorescent read-out probe"	10	2020	3	3	406	131	3	1	30	0	"new journal of chemistry"	2.5
+"Meta-Analysis of the Alzheimer's Disease Human Brain Transcriptome and Functional Dissection in Mouse Models"	173	2020	64	103	1134	108	10	1	122	1	"cell reports"	6.9
+"Evidence of high bed net usage from a list randomization experiments in rural Gambia"	0	2020	6	9	2443	84	0	1	26	1	"malaria journal"	3
+"A DNA-Binding Bromodomain-Containing Protein Interacts with and Reduces Rx1-Mediated Immune Response to Potato Virus X"	10	2020	9	14	1323	118	10	1	61	1	"plant communications"	4.5
+"An investigation of the antileishmanial properties of semi-synthetic saponins"	14	2020	14	21	1915	77	10	1	91	1	"rsc medicinal chemistry"	3.4
+"A nucleotidyltransferase toxin inhibits growth of Mycobacterium tuberculosis through inactivation of tRNA acceptor stems"	32	2020	10	12	1055	120	10	1	56	1	"science advances"	12.5
+"Basal stomatal aperture is regulated by GA-DELLAs in Arabidopsis"	6	2020	3	4	0	64	3	1	23	1	"journal of plant physiology"	4.1
+"Unrestrained ESCRT-III drives micronuclear catastrophe and chromosome fragmentation"	86	2020	20	34	1390	83	10	1	70	1	"nature cell biology"	19.1
+"Scientists' warning on invasive alien species"	1331	2020	23	39	2087	45	10	1	295	1	"biological reviews"	11.7
+"SoilTemp: A global database of near-surface temperature"	133	2020	172	225	1552	55	10	1	67	1	"global change biology"	12
+"Economic use of plants is key to their naturalization success"	99	2020	14	17	1077	61	8	1	63	1	"nature communications"	15.7
+"Crystal structures of SAMHD1 inhibitor complexes reveal the mechanism of water-mediated dNTP hydrolysis"	29	2020	7	9	1667	103	10	1	91	1	"nature communications"	15.7
+"Identification and characterization of immature Anopheles and culicines (Diptera: Culicidae) at three sites of varying malaria transmission intensities in Uganda"	4	2020	15	18	2905	161	3	1	42	1	"malaria journal"	3
+"Conditional and biased regeneration of cone photoreceptor types in the zebrafish retina"	21	2020	5	9	1655	87	10	1	61	1	"journal of comparative neurology"	2.1
+"Plant carbon allocation drives turnover of old soil organic matter in permafrost tundra soils"	42	2020	6	6	1503	93	10	1	46	1	"global change biology"	12
+"Light microscopy of the endoplasmic reticulum-membrane contact sites in plants"	8	2020	4	5	771	78	10	1	64	1	"journal of microscopy"	1.9
+"Bitter fruits of hard labour: diet metabarcoding and telemetry reveal that urban songbirds travel further for lower-quality food"	38	2020	5	7	1353	128	10	0	77	1	"oecologia"	2.3
+"Reactive stress-coping styles show more variable reproductive expenditure and fitness outcomes"	9	2020	5	6	1490	94	10	1	95	1	"scientific reports"	4.6
+"Population genetic diversity and historical dynamics of Fraser's dolphins Lagenodelphis hosei"	1	2020	6	9	1466	93	10	1	85	1	"marine ecology progress series"	2.1
+"Competition and hybridization drive interspecific territoriality in birds"	51	2020	3	3	1624	73	10	1	84	1	"proceedings of the national academy of sciences of the united states of america"	11.1
+"The application of a heat-inducible CRISPR/Cas12b (C2c1) genome editing system in tetraploid cotton (G. hirsutum) plants"	77	2020	15	15	1074	120	4	1	36	1	"plant biotechnology journal"	10.5
+"Antitoxin autoregulation of M. tuberculosis toxin-antitoxin expression through negative cooperativity arising from multiple inverted repeat sequences"	11	2020	5	5	1577	149	10	1	72	1	"biochemical journal"	4.3
+"Wnt gene regulation and function during maxillary palp development in Drosophila melanogaster"	2	2020	4	6	1886	93	9	1	45	1	"developmental biology"	4.1
+"Septoria Leaf Blotch and Reduced Nitrogen Availability Alter WRKY Transcription Factor Expression in a Codependent Manner"	6	2020	8	9	1303	121	10	1	41	1	"international journal of molecular sciences"	4.9
+"The development of tactile social interactions in Corydoras aeneus larvae"	5	2020	4	5	1052	73	9	0	34	1	"behaviour"	1
+"Long non-coding RNA Neat1 regulates adaptive behavioural response to stress in mice"	50	2020	11	18	1675	83	10	1	82	1	"translational psychiatry"	6.2
+"Are we designing fishways for diversity? Potential selection on alternative phenotypes resulting from differential passage in brown trout"	21	2020	7	7	1803	137	10	1	67	1	"journal of environmental management"	8.4
+"Demography and adaptation promoting evolutionary transitions in a mammalian genus that diversified during the Pleistocene"	15	2020	7	8	1598	121	10	1	89	1	"molecular ecology"	4.5
+"Immune landscape in Burkitt lymphoma reveals M2-macrophage polarization and correlation between PD-L1 expression and non-canonical EBV latency program"	32	2020	19	22	1343	150	7	1	52	1	"infectious agents and cancer"	2.8
+"MTV proteins unveil ER- and microtubule-associated compartments in the plant vacuolar trafficking pathway"	21	2020	14	21	1470	105	10	1	84	1	"proceedings of the national academy of sciences of the united states of america"	11.1
+"Are national barrier inventories fit for stream connectivity restoration needs? A test of two catchments"	15	2020	3	4	1327	104	9	0	41	1	"water and environment journal"	1.8
+"Whole Exome Sequencing Reveals Novel and Recurrent Disease-Causing Variants in Lens Specific Gap Junctional Protein Encoding Genes Causing Congenital Cataract"	6	2020	7	11	1309	158	5	1	39	1	"genes"	2.8
+"Anticancer Ruthenium Complexes with HDAC Isoform Selectivity"	10	2020	6	6	449	60	6	1	41	1	"molecules"	4.6
+"Microsatellite marker development in the crop wild relative Linum bienne using genome skimming"	5	2020	7	7	1006	94	2	1	18	1	"applications in plant sciences"	10.5
+"Phylogenomics of the genus Tursiops and closely related Delphininae reveals extensive reticulation among lineages and provides inference about eco-evolutionary drivers"	46	2020	23	27	1760	167	10	1	96	1	"molecular phylogenetics and evolution"	3.6
+"EML4-ALK V3 oncogenic fusion proteins promote microtubule stabilization and accelerated migration through NEK9 and NEK7"	32	2020	13	14	1152	119	10	1	58	1	"journal of cell science"	3.6
+"Deciphering interior polarity of lysosome in live cancer and normal cells using spectral scanning microscopy"	17	2020	3	3	1383	108	3	1	28	0	"journal of photochemistry and photobiology bbiology"	3.7
+"The negative regulator SMAX1 controls mycorrhizal symbiosis and strigolactone biosynthesis in rice"	86	2020	14	17	1509	98	10	1	91	1	"nature communications"	15.7
+"The Social and Material Life of Antimicrobial Clay: Exploring Antimicrobial Resistance, Medicines' Materiality, and Medicines Optimization"	4	2020	2	2	2362	138	10	1	110	1	"frontiers in sociology"	2.2
+"Will rising atmospheric CO2 concentration inhibit nitrate assimilation in shoots but enhance it in roots of C3 plants?"	21	2020	7	9	1296	118	10	0	31	1	"physiologia plantarum"	3.2
+"A single-cell transcriptomic atlas of the adult Drosophila ventral nerve cord"	87	2020	7	7	952	77	10	1	148	1	"elife"	4.2
+"SUMO Conjugation to BZR1 Enables Brassinosteroid Signaling to Integrate Environmental Cues to Shape Plant Growth"	54	2020	6	6	1027	112	10	1	45	1	"current biology"	7.3
+"Applications of novel bioreactor technology to enhance the viability and function of cultured cells and tissues"	9	2020	4	5	1144	111	10	1	33	1	"interface focus"	3.6
+"A bacteriophage mimic of the bacterial nucleoid-associated protein Fis"	4	2020	17	20	991	70	10	1	69	1	"biochemical journal"	4.3
+"Understanding hormonal crosstalk in Arabidopsis root development via emulation and history matching"	2	2020	4	4	1341	99	10	1	88	1	"statistical applications in genetics and molecular biology"	0.4
+"Recombinant Lectin from Tepary Bean (Phaseolus.acutifolius) with Specific Recognition for Cancer-Associated Glycans: Production, Structural Characterization, and Target Identification"	9	2020	8	9	1464	183	6	1	39	1	"biomolecules"	4.8
+"Transpiration from subarctic deciduous woodlands: Environmental controls and contribution to ecosystem evapotranspiration"	19	2020	14	21	1809	121	10	1	63	1	"ecohydrology"	2.1
+"Vector bionomics and vectorial capacity as emergent properties of mosquito behaviors and ecology"	19	2020	21	28	2668	96	6	1	43	1	"plos computational biology"	3.6
+"Burning savanna for avian species richness and functional diversity"	15	2020	7	7	2316	67	10	1	94	1	"ecological applications"	4.3
+"A novel missense mutation in LIM2 causing isolated autosomal dominant congenital cataract"	7	2020	7	13	836	89	3	1	14	1	"ophthalmic genetics"	1
+"Best practice for collar deployment of tri-axial accelerometers on a terrestrial quadruped to provide accurate measurement of body acceleration"	18	2020	5	5	1832	143	4	1	35	1	"animal biotelemetry"	2.5
+"An intestinal zinc sensor regulates food intake and developmental growth"	48	2020	24	35	1601	72	10	1	69	1	"nature"	48.5
+"GSP4PDB: a web tool to visualize, search and explore protein-ligand structural patterns"	18	2020	5	10	1360	87	4	1	46	1	"bmc bioinformatics"	2.9
+"Sex-specific impact of inbreeding on pathogen load in the striped dolphin"	7	2020	6	7	1746	73	10	1	67	1	"proceedings of the royal society bbiological sciences"	3.5
+"What is the value of wild animal welfare for restoration ecology?"	7	2020	3	4	1304	65	2	0	37	1	"restoration ecology"	2.7
+"Limited use of transformative adaptation in response to social-ecological shifts driven by climate change"	40	2020	5	9	1744	105	10	1	79	1	"ecology and society"	5.5
+"Characterization of the Genetic Architecture Underlying Eye Size Variation Within Drosophila melanogaster and Drosophila simulans"	18	2020	8	10	1769	129	9	1	75	1	"g3genes genomes genetics"	2.2
+"Surgical implantation of radio tags in three eel species (Anguilla spp.) in South Africa"	5	2020	5	6	609	88	10	1	39	1	"journal of fish biology"	2.3
+"Obtaining Tertiary Protein Structures by the ab Initio Interpretation of Small Angle X-ray Scattering Data"	10	2020	4	6	1020	106	5	1	52	1	"journal of chemical theory and computation"	5.5
+"Responses of the putative trachoma vector, Musca sorbens, to volatile semiochemicals from human faeces"	16	2020	19	28	2787	102	10	1	41	1	"plos neglected tropical diseases"	3.4
+"Housing and child health in sub-Saharan Africa: A cross-sectional analysis"	68	2020	7	9	3097	74	2	1	40	1	"plos medicine"	9.9
+"Combined GWAS and eQTL analysis uncovers a genetic regulatory network orchestrating the initiation of secondary cell wall development in cotton"	98	2020	17	17	1419	143	10	1	67	1	"new phytologist"	8.1
+"Mud crab fishery in climate vulnerable coastal Bangladesh: an analysis towards sustainable development"	33	2020	9	11	1953	102	10	1	125	0	"aquaculture international"	2.4
+"Intestinal intermediate filament polypeptides in C. elegans: Common and isotype-specific contributions to intestinal ultrastructure and function"	17	2020	7	7	1420	144	10	1	57	1	"scientific reports"	4.6
+"A global assessment of the drivers of threatened terrestrial species richness"	68	2020	3	3	1421	77	10	1	81	1	"nature communications"	15.7
+"Multiple scattering in scanning helium microscopy"	12	2020	9	9	1285	49	1	1	22	1	"applied physics letters"	3.6
+"Structural basis of transcription inhibition by the DNA mimic protein Ocr of bacteriophage T7"	14	2020	7	8	942	93	10	1	55	1	"elife"	4.2
+"Tradeoffs in the evolution of plant farming by ants"	14	2020	4	4	1586	51	4	1	41	1	"proceedings of the national academy of sciences of the united states of america"	11.1
+"The Origin of Land Plants Is Rooted in Two Bursts of Genomic Novelty"	89	2020	3	5	1541	68	6	1	54	1	"current biology"	7.3
+"Transitions between the Terrestrial and Epiphytic Habit Drove the Evolution of Seed-Aerodynamic Traits in Orchids"	11	2020	8	10	1032	113	8	1	49	0	"american naturalist"	2.7
+"Gene content evolution in the arthropods"	149	2020	79	99	1335	40	10	1	61	1	"genome biology"	9.4
+"A Research Agenda for Microclimate Ecology in Human-Modified Tropical Forests"	33	2020	19	21	1182	77	10	1	108	1	"frontiers in forests and global change"	3.2
+"CD40L membrane retention enhances the immunostimulatory effects of CD40 ligation"	20	2020	6	9	1512	80	10	1	41	1	"scientific reports"	4.6
+"Invasive non-native species likely to threaten biodiversity and ecosystems in the Antarctic Peninsula region"	126	2020	33	34	1982	108	10	1	115	1	"global change biology"	12
+"African freshwater eel species (Anguilla spp.) identification through DNA barcoding"	10	2020	5	6	1045	83	2	0	39	1	"marine and freshwater research"	1.5
+"Preventing yellow fever epidemics in Asian megacities: how can cities control mosquito-transmitted diseases?"	2	2023	2	2	1200	108	2	1	21	1	"cities and health"	2
+"Behavioural responses of non-breeding waterbirds to marine traffic in the near-shore environment"	1	2021	10	10	1725	96	10	1	58	1	"bird study"	0.6
+"ALS-linked cytoplasmic FUS assemblies are compositionally different from physiological stress granules and sequester hnRNPA3, a novel modifier of FUS toxicity"	23	2022	8	10	2026	158	10	1	62	1	"neurobiology of disease"	5.6
+"Antibacterial Activity of Clay Soils against Food-Borne Salmonella typhimurium and Staphylococcus aureus"	8	2022	7	8	1517	104	4	1	39	1	"molecules"	4.6
+"Lens Epithelial Cell Proliferation in Response to Ionizing Radiation"	12	2022	7	10	1169	68	10	1	56	0	"radiation research"	2.7
+"Radiation-induced DNA Damage and Repair in Lens Epithelial Cells of both Ptch1(+/-) and Ercc2(+/-) Mutated Mice"	8	2022	8	9	1063	111	10	1	41	1	"radiation research"	2.7
+"Insights into the Antibacterial Mechanism of Action of Chelating Agents by Selective Deprivation of Iron, Manganese, and Zinc"	20	2022	11	11	2423	125	10	1	88	1	"applied and environmental microbiology"	3.7
+"On the Nature of Murine Radiation-Induced Subcapsular Cataracts: Optical Coherence Tomography-Based Fine Classification, In Vivo Dynamics and Impact on Visual Acuity"	11	2022	7	11	1719	165	4	1	37	1	"radiation research"	2.7
+"Evolutionary drivers of morphological differentiation among three bottlenose dolphin lineages, Tursiops spp. (Delphinidae), in the northwest Indian Ocean utilizing linear and geometric morphometric techniques"	4	2022	9	10	1392	208	5	1	61	1	"biological journal of the linnean society"	1.5
+"Rab11-FIP1/RCP Functions as a Major Signalling Hub in the Oncogenic Roles of Mutant p53 in Cancer"	2	2021	4	7	732	97	10	1	66	1	"frontiers in oncology"	7.6
+"The global loss of floristic uniqueness"	51	2021	28	33	1862	39	6	1	61	1	"nature communications"	15.7
+"Approach Direction Prior to Landing Explains Patterns of Colour Learning in Bees"	6	2021	5	6	1439	80	10	1	85	1	"frontiers in physiology"	3.4
+"Evaluation of the Role of p53 Tumour Suppressor Posttranslational Modifications and TTC5 Cofactor in Lung Cancer"	4	2021	13	13	1769	112	10	0	57	1	"international journal of molecular sciences"	4.9
+"Widespread retention of ohnologs in key developmental gene families following whole-genome duplication in arachnopulmonates"	1	2021	9	13	1707	123	10	1	99	1	"g3genes genomes genetics"	2.2
+"Nature-dependent people: Mapping human direct use of nature for basic needs across the tropics"	99	2021	4	7	944	94	10	1	58	1	"global environmental changehuman and policy dimensions"	9.1
+"Tea-Essential Oil-Metal Hybrid Nanocoatings for Bacterial and Viral Inactivation"	9	2021	3	3	1554	80	10	1	57	1	"acs applied nano materials"	5.5
+"Behaviour, temperature and terrain slope impact estimates of energy expenditure using oxygen and dynamic body acceleration"	6	2021	5	5	2137	122	10	1	76	1	"animal biotelemetry"	2.5
+"Current methods and future directions in avian diet analysis"	54	2022	14	18	1473	60	10	0	343	1	"ornithology"	1.7
+"Harnessing epigenetic variability for crop improvement: current status and future prospects"	8	2022	3	5	1314	91	10	1	86	0	"genes and genomics"	1.7
+"The importance of the epithelial fibre cell interface to lens regeneration in an in vivo rat model and in a human bag-in-the-lens (BiL) sample"	4	2021	10	12	1723	142	10	1	101	1	"experimental eye research"	2.7
+"Mental Health and Wellbeing of Retired Elite and Amateur Rugby Players and Non-contact Athletes and Associations with Sports-Related Concussion: The UK Rugby Health Project"	27	2022	12	22	2865	172	10	1	60	1	"sports medicine"	9.4
+"Nature-Inspired Substrate-Independent Omniphobic and Antimicrobial Slippery Surfaces"	10	2022	4	4	1247	84	10	1	70	1	"advanced engineering materials"	3.3
+"Environmental and socioeconomic correlates of extinction risk in endemic species"	21	2022	13	20	2043	80	10	1	65	1	"diversity and distributions"	6
+"Pathogenic variants in the CYP21A2 gene cause isolated autosomal dominant congenital posterior polar cataracts"	6	2022	6	10	1688	110	9	1	35	1	"ophthalmic genetics"	1
+"Short-Term Effects of Low-Head Barrier Removals on Fish Communities and Habitats"	9	2021	6	7	1814	80	5	0	43	1	"frontiers in ecology and evolution"	4.5
+"A single amino acid polymorphism in a conserved effector of the multihost blast fungus pathogen expands host-target binding spectrum"	38	2021	8	10	3664	132	10	1	97	1	"plos pathogens"	4.9
+"Acquisition of ionic copper by the bacterial outer membrane protein OprC through a novel binding site"	21	2021	7	8	1102	101	10	1	70	1	"plos biology"	7.2
+"Chalcones identify cTXNPx as a potential antileishmanial drug target"	26	2021	15	18	2498	68	10	1	78	1	"plos neglected tropical diseases"	3.4
+"The Histidine Ammonia Lyase of Trypanosoma cruzi Is Involved in Acidocalcisome Alkalinization and Is Essential for Survival under Starvation Conditions"	9	2021	5	8	1953	151	10	1	51	1	"mbio"	4.7
+"Effect of roof colour on indoor temperature and human comfort levels, with implications for malaria control: a pilot study using experimental houses in rural Gambia"	4	2021	8	13	2193	164	2	1	25	1	"malaria journal"	3
+"Genome-wide transcriptome signatures of ant-farmed Squamellaria epiphytes reveal key functions in a unique symbiosis"	4	2021	6	6	1590	116	10	1	80	1	"ecology and evolution"	2.3
+"Phenological trends in the pre- and post-breeding migration of long-distance migratory birds"	29	2022	5	5	1995	92	10	1	69	1	"global change biology"	12
+"Holocene expansion of the Caledonian pinewoods: spatial and temporal patterns at regional and landscape scales"	0	2021	2	2	1599	110	7	1	57	1	"plant ecology and diversity"	1.6
+"Estimating intervention effectiveness in trials of malaria interventions with contamination"	3	2021	8	13	1760	91	5	1	35	1	"malaria journal"	3
+"Applying C. elegans to the Industrial Drug Discovery Process to Slow Aging"	6	2021	2	4	1082	74	5	1	56	1	"frontiers in aging"	4.5
+"The phage defence island of a multidrug resistant plasmid uses both BREX and type IV restriction for complementary protection from viruses"	55	2021	8	8	1425	138	10	1	63	1	"nucleic acids research"	13.1
+"Local DNA microviscosity converts ruthenium polypyridyl complexes to ultrasensitive photosensitizers"	5	2021	6	6	1167	100	8	1	43	0	"journal of molecular liquids"	5.2
+"New Insights Into the Anticonvulsant Effects of Essential Oil From Melissa officinalis L. (Lemon Balm)"	14	2021	7	9	1408	102	10	1	113	1	"frontiers in pharmacology"	4.8
+"Flavonoid-based inhibitors of the Phi-class glutathione transferase from black-grass to combat multiple herbicide resistance"	9	2021	15	16	1729	124	10	1	44	1	"organic and biomolecular chemistry"	2.7
+"Characteristics of the naturalized flora of Southern Africa largely reflect the non-random introduction of alien species for cultivation"	14	2021	12	16	1982	136	10	1	83	1	"ecography"	4.8
+"Mechanisms of reduced interspecific interference between territorial species"	10	2022	4	4	2281	76	10	1	92	1	"behavioral ecology"	2.2
+"Where nothing stands still: quantifying nomadism in Australian arid-zone birds"	3	2022	5	6	1759	78	10	1	69	0	"landscape ecology"	3.7
+"Risk factors associated with house entry of malaria vectors in an area of Burkina Faso with high, persistent malaria transmission and high insecticide resistance"	4	2021	13	13	1840	161	3	1	40	1	"malaria journal"	3
+"The Interplay between Histamine H4 Receptor and the Kidney Function: The Lesson from H4 Receptor Knockout Mice"	2	2021	11	12	1353	110	10	1	65	1	"biomolecules"	4.8
+"Waste to resource: use of water treatment residual for increased maize productivity and micronutrient content"	6	2022	7	8	1760	109	10	1	75	1	"environmental geochemistry and health"	3.8
+"The microbiology of rebuilding soils with water treatment residual co-amendments: Risks and benefits"	2	2021	8	9	1846	100	10	1	72	1	"journal of environmental quality"	2.3
+"Mycorrhizal types influence island biogeography of plants"	22	2021	15	15	1586	57	8	1	64	1	"communications biology"	5.1
+"STING nuclear partners contribute to innate immune signaling responses"	27	2021	15	18	1049	70	10	1	100	1	"iscience"	4.1
+"Comparative genomics provides insights into the aquatic adaptations of mammals"	68	2021	41	53	1110	78	10	1	90	1	"proceedings of the national academy of sciences of the united states of america"	11.1
+"Risk factors for Plasmodium falciparum infection in pregnant women in Burkina Faso: a community-based cross-sectional survey"	6	2021	11	12	2122	124	4	1	47	1	"malaria journal"	3
+"Multiple Occurrences of a 168-Nucleotide Deletion in SARS-CoV-2 ORF8, Unnoticed by Standard Amplicon Sequencing and Variant Calling Pipelines"	9	2021	14	20	1432	141	2	1	32	1	"virusesbasel"	3.5
+"Ubiquitin is a carbon dioxide-binding protein"	18	2021	11	13	944	45	10	1	60	1	"science advances"	12.5
+"Reversion of fruit-dependent inhibition of flowering in Citrus requires sprouting of buds with epigenetically silenced CcMADS19"	13	2022	9	9	968	127	5	1	30	1	"new phytologist"	8.1
+"Inhibitory Compounds Targeting Plasmodium falciparum Gyrase B"	11	2021	5	10	1622	61	5	1	45	1	"antimicrobial agents and chemotherapy"	4.5
+"Applying TADF Emitters in Bioimaging and Sensing-A Novel Approach Using Liposomes for Encapsulation and Cellular Uptake"	7	2021	8	8	943	119	2	1	29	1	"frontiers in chemistry"	4.2
+"Biallelic SYNE2 Missense Mutations Leading to Nesprin-2 Giant Hypo-Expression Are Associated with Intellectual Disability and Autism"	9	2021	15	20	1535	132	10	1	94	1	"genes"	2.8
+"Phylogenetic structure of alien plant species pools from European donor habitats"	9	2021	14	18	2063	80	10	1	83	1	"global ecology and biogeography"	6
+"The use of European river lamprey as bait by the UK coarse predator angling community"	3	2021	2	2	943	85	10	1	86	1	"fisheries management and ecology"	2
+"Fish community and abundance response to improved connectivity and more natural hydromorphology in a post-industrial subcatchment"	20	2022	4	8	2248	129	10	1	93	1	"science of the total environment"	8
+"Wild meat trade over the last 45 years in the Peruvian Amazon"	34	2022	12	24	1722	61	0	1	38	1	"conservation biology"	5.5
+"Population structure associated with bioregion and seasonal prey distribution for Indo-Pacific bottlenose dolphins (Tursiops aduncus) in South Africa"	1	2021	8	13	1362	149	10	1	98	1	"molecular ecology"	4.5
+"Time-series transcriptomics reveals a BBX32-directed control of acclimation to high light in mature Arabidopsis leaves"	17	2021	17	24	1525	118	10	1	124	1	"plant journal"	5.7
+"Three-dimensional X-ray-computed tomography of 3300-to 6000-year-old Citrullus seeds from Libya and Egypt compared to extant seeds throws doubts on species assignments"	7	2021	7	8	857	167	3	1	50	1	"plants people planet"	3.6
+"Variants in PAX6, PITX3 and HSF4 causing autosomal dominant congenital cataracts"	5	2022	6	9	1111	80	10	1	69	1	"eye"	4.6
+"Circulating Gremlin-1 is elevated in systemic sclerosis patients"	8	2021	1	1	1481	64	2	0	21	1	"journal of scleroderma and related disorders"	1.2
+"Tempo and mode of morphological evolution are decoupled from latitude in birds"	9	2021	6	7	1031	78	10	1	94	1	"plos biology"	7.2
+"The Cell-Permeable Derivative of the Immunoregulatory Metabolite Itaconate, 4-Octyl Itaconate, Is Anti-Fibrotic in Systemic Sclerosis"	24	2021	6	6	1600	133	8	0	37	1	"cells"	6.6
+"The role of individual behavioral traits on fishway passage attempt behavior"	18	2021	2	2	2035	76	10	0	85	1	"ecology and evolution"	2.3
+"Potential alien ranges of European plants will shrink in the future, but less so for already naturalized than for not yet naturalized species"	11	2021	23	32	2073	141	10	1	89	1	"diversity and distributions"	6
+"Data Descriptor: Pacific Introduced Flora (PaciFLora)"	1	2021	14	17	0	53	1	1	45	1	"biodiversity data journal"	2.5
+"Projected climatic changes lead to biome changes in areas of previously constant biome"	11	2021	7	8	1835	86	7	1	37	1	"journal of biogeography"	3.6
+"Hundreds of nuclear and plastid loci yield novel insights into orchid relationships"	52	2021	22	24	1984	83	10	1	123	1	"american journal of botany"	3.9
+"Gender Differences of Dementia in Response to Intensive Self-Administered Transcranial and Intraocular Near-Infrared Stimulation"	17	2021	9	9	2432	128	10	1	78	1	"cureus journal of medical science"	1.3
+"Molecular Clocks and Archeogenomics of a Late Period Egyptian Date Palm Leaf Reveal Introgression from Wild Relatives and Add Timestamps on the Domestication"	18	2021	29	36	1735	157	10	1	118	1	"molecular biology and evolution"	5.3
+"Dominant effect of gap junction communication in wound-induced calcium-wave, NFAT activation and wound closure in keratinocytes"	8	2021	6	8	1578	127	10	1	53	1	"journal of cellular physiology"	4
+"Pyriproxyfen-treated bed nets reduce reproductive fitness and longevity of pyrethroid-resistant Anopheles gambiae under laboratory and field conditions"	15	2021	10	11	2499	151	10	1	41	1	"malaria journal"	3
+"The importance of considering age when quantifying wild animals' welfare"	21	2021	1	2	1187	72	10	1	107	1	"biological reviews"	11.7
+"Crystal structure of the anti-CRISPR repressor Aca2"	7	2021	7	11	1089	51	7	1	42	1	"journal of structural biology"	2.7
+"Global transpiration data from sap flow measurements: the SAPFLUXNET database"	113	2021	164	207	2219	77	10	1	168	1	"earth system science data"	11.6
+"A chromosome-level genome of a Kordofan melon illuminates the origin of domesticated watermelons"	34	2021	6	7	1700	96	10	1	75	1	"proceedings of the national academy of sciences of the united states of america"	11.1
+"Limitations of using surrogates for behaviour classification of accelerometer data: refining methods using random forest models in Caprids"	22	2021	7	8	2355	138	10	1	55	1	"movement ecology"	3.9
+"BBLN-1 is essential for intermediate filament organization and apical membrane morphology"	11	2021	13	19	1344	89	10	1	70	1	"current biology"	7.3
+"Bone Morphogenetic Protein Antagonist Gremlin-1 Increases Myofibroblast Transition in Dermal Fibroblasts: Implications for Systemic Sclerosis"	16	2021	9	9	2038	141	10	0	49	1	"frontiers in cell and developmental biology"	4.3
+"An external telemetry system for recording resting heart rate variability and heart rate in free-ranging large wild mammals"	5	2021	6	9	2131	123	10	1	64	1	"plos one"	2.6
+"The Quorum Sensing Auto-Inducer 2 (AI-2) Stimulates Nitrogen Fixation and Favors Ethanol Production over Biomass Accumulation in Zymomonas mobilis"	5	2021	16	17	1451	146	10	1	65	1	"international journal of molecular sciences"	4.9
+"Dimensions of invasiveness: Links between local abundance, geographic range size, and habitat breadth in Europe's alien and native floras"	68	2021	59	67	1836	137	10	1	101	1	"proceedings of the national academy of sciences of the united states of america"	11.1
+"Climate Variability May Delay Post-Fire Recovery of Boreal Forest in Southern Siberia, Russia"	14	2021	7	13	2474	93	10	1	78	1	"remote sensing"	4.1
+"Natural temperature fluctuations promote COOLAIR regulation of FLC"	45	2021	10	10	1596	66	10	1	54	1	"genes and development"	7.7
+"The relationship between house height and mosquito house entry: an experimental study in rural Gambia"	12	2021	12	15	904	101	6	1	44	1	"journal of the royal society interface"	3.5
+"TaWRKY10 transcription factor is a novel jasmonic acid signalling regulator involved in immunity against Septoria tritici blotch disease in wheat"	5	2021	8	8	1347	145	8	1	36	1	"plant pathology"	2.4
+"Deep conservation of ribosome stall sites across RNA processing genes"	16	2021	5	9	1321	69	10	1	90	1	"nar genomics and bioinformatics"	2.8
+"Persistent soil seed banks promote naturalisation and invasiveness in flowering plants"	45	2021	11	16	1056	86	10	1	101	1	"ecology letters"	7.9
+"Probing the Catalytic Mechanism and Inhibition of SAMHD1 Using the Differential Properties of Rp- and Sp-dNTPαS Diastereomers"	9	2021	6	6	1873	125	10	1	77	1	"biochemistry"	3
+"Ultraviolet light-induced collagen degradation inhibits melanoma invasion"	51	2021	17	21	1495	73	10	1	75	1	"nature communications"	15.7
+"Impact of increased ventilation on indoor temperature and malaria mosquito density: an experimental study in The Gambia"	20	2021	13	16	1450	119	5	1	29	1	"journal of the royal society interface"	3.5
+"NETWORKED2-subfamily proteins regulate the cortical actin cytoskeleton of growing pollen tubes and polarised pollen tube growth"	12	2021	6	7	1265	127	10	1	41	1	"new phytologist"	8.1
+"Conservation genetics of the European fallow deer: a reply to Marchesini et al."	0	2021	4	4	730	79	2	0	23	1	"mammalian biology"	2.3
+"Using Advanced Cell Culture Techniques to Differentiate Pluripotent Stem Cells and Recreate Tissue Structures Representative of Teratoma Xenografts"	4	2021	6	7	2368	147	6	1	58	1	"frontiers in cell and developmental biology"	4.3
+"Comparative biogeography and the evolution of population structure for bottlenose and common dolphins in the Indian Ocean"	5	2021	18	19	2048	121	10	1	96	1	"journal of biogeography"	3.6
+"Isolation of Arabidopsis extracellular ATP binding proteins by affinity proteomics and identification of PHOSPHOLIPASE C-LIKE 1 as an extracellular protein essential for fumonisin B1 toxicity"	10	2021	6	6	1847	191	10	1	82	1	"plant journal"	5.7
+"Rapid response of fish and aquatic habitat to removal of a tidal barrier"	20	2021	3	4	2086	72	10	1	88	1	"aquatic conservationmarine and freshwater ecosystems"	2.2
+"Site-Based Conservation of Terrestrial Bird Species in the Caribbean and Central and South America Under Climate Change"	2	2021	5	7	2218	119	10	1	95	1	"frontiers in ecology and evolution"	4.5
+"iRFP (near-infrared fluorescent protein) imaging of subcutaneous and deep tissue tumours in mice highlights differences between imaging platforms"	9	2021	6	6	1336	145	7	1	30	1	"cancer cell international"	6
+"A combination of genome-wide and transcriptome-wide association studies reveals genetic elements leading to male sterility during high temperature stress in cotton"	48	2021	23	23	1129	163	10	1	80	1	"new phytologist"	8.1
+"Culturing Keratinocytes on Biomimetic Substrates Facilitates Improved Epidermal Assembly In Vitro"	7	2021	12	12	1478	97	10	1	72	1	"cells"	6.6
+"Quantitative Proteomics Reveals that Hsp90 Inhibition Dynamically Regulates Global Protein Synthesis in Leishmania mexicana"	14	2021	5	5	3169	123	10	1	87	1	"msystems"	4.6
+"Jasonia glutinosa (L.) DC., a Traditional Herbal Tea, Exerts Antioxidant and Neuroprotective Properties in Different In Vitro and In Vivo Systems"	7	2021	6	10	1552	145	10	1	44	1	"biologybasel"	3.5
+"The insecticidal activity of recombinant nemertide toxin α-1 from Lineus longissimus towards pests and beneficial species"	6	2021	4	4	1974	121	4	1	28	1	"toxicon"	2.4
+"Cotton pan-genome retrieves the lost sequences and genes during domestication and selection"	105	2021	18	18	1160	91	10	1	93	1	"genome biology"	9.4
+"Spatial ecology of freshwater eels in South Africa: implications for conservation"	4	2021	5	6	1363	81	0	1	48	0	"hydrobiologia"	2.5
+"Comparative transcriptomics reveals desynchronisation of gene expression during the floral transition between Arabidopsis and Brassica rapa cultivars"	4	2021	11	12	994	149	9	1	66	1	"quantitative plant biology"	2.5
+"A methodology for carbamate posttranslational modification discovery and its application in Escherichia coli"	5	2021	2	2	1149	108	6	1	29	1	"interface focus"	3.6
+"A PIT-tag-based method for measuring individual bait uptake in small mammals"	7	2021	5	6	2150	76	2	1	29	1	"ecological solutions and evidence"	2.6
+"Putrescine Depletion Affects Arabidopsis Root Meristem Size by Modulating Auxin and Cytokinin Signaling and ROS Accumulation"	29	2021	11	17	1493	124	0	1	80	1	"international journal of molecular sciences"	4.9
+"Using indices of species' potential range to inform conservation status"	5	2021	10	12	2044	71	0	1	55	1	"ecological indicators"	6.9
+"Bioinspired and eco-friendly high efficacy cinnamaldehyde antibacterial surfaces"	48	2021	6	6	813	80	10	1	83	1	"journal of materials chemistry b"	5.7
+"Neutrophils induce paracrine telomere dysfunction and senescence in ROS-dependent manner"	141	2021	37	52	1095	88	10	1	58	1	"embo journal"	8.2
+"The Evolution of Sox Gene Repertoires and Regulation of Segmentation in Arachnids"	13	2021	10	12	1416	81	6	1	49	1	"molecular biology and evolution"	5.3
+"Do dispersers shape diaspore mass in vespicochory?"	4	2021	4	7	0	50	0	1	18	0	"ecology"	4.3
+"An inexpensive, 3D-printable breast muscle meter for field ornithologists"	6	2021	8	15	1413	73	8	1	26	1	"journal of field ornithology"	0.9
+"A novel plant actin-microtubule bridging complex regulates cytoskeletal and ER structure at ER-PM contact sites"	43	2021	10	15	1437	111	10	1	47	1	"current biology"	7.3
+"Genomic signatures of divergent selection are associated with social behaviour for spinner dolphin ecotypes"	8	2021	6	7	2023	107	10	1	116	1	"molecular ecology"	4.5
+"AUXIN RESPONSE FACTOR 18-HISTONE DEACETYLASE 6 module regulates floral organ identity in rose (Rosa hybrida)"	42	2021	14	15	1176	108	8	1	58	1	"plant physiology"	6.9
+"Bird communities in African cocoa agroforestry are diverse but lack specialized insectivores"	34	2021	11	21	2039	92	10	1	68	1	"journal of applied ecology"	4.8
+"Mediator Subunits MED16, MED14, and MED2 Are Required for Activation of ABRE-Dependent Transcription in Arabidopsis"	13	2021	11	17	1386	115	10	1	70	1	"frontiers in plant science"	4.8
+"SUMO enables substrate selectivity by mitogen-activated protein kinases to regulate immunity in plants"	35	2021	11	12	1661	102	10	1	39	1	"proceedings of the national academy of sciences of the united states of america"	11.1
+"Impact of seasonality and malaria control interventions on Anopheles density and species composition from three areas of Uganda with differing malaria endemicity"	19	2021	11	13	2480	161	10	1	71	1	"malaria journal"	3
+"Detecting genetic signals of selection in heavily bottlenecked reindeer populations by comparing parallel founder events"	6	2021	3	3	1500	120	10	1	93	1	"molecular ecology"	4.5
+"Ribosome stalling and SGS3 phase separation prime the epigenetic silencing of transposons"	60	2021	6	12	1388	89	8	1	35	0	"nature plants"	13.6
+"Isolation and Characterisation of Bacteriophages with Activity against Invasive Non-Typhoidal Salmonella Causing Bloodstream Infection in Malawi"	12	2021	12	15	846	144	9	1	64	1	"virusesbasel"	3.5
+"Neuronal SKN-1B modulates nutritional signalling pathways and mitochondrial networks to control satiety"	17	2021	12	12	2382	103	6	1	73	1	"plos genetics"	3.7
+"High ensemble concentration of photo-stable NV centers in Type Ib nanodiamonds by thermal assisted migration of native vacancies"	4	2021	7	9	1294	128	6	1	57	0	"diamond and related materials"	5.1
+"Mutant p53 promotes RCP-dependent chemoresistance coinciding with increased delivery of P-glycoprotein to the plasma membrane"	17	2021	13	18	1265	125	0	1	53	1	"cell death and disease"	9.6
+"SambaR: An R package for fast, easy and reproducible population-genetic analyses of biallelic SNP data sets"	69	2021	4	7	1920	107	7	1	61	1	"molecular ecology resources"	5.5
+"A Single-Nucleotide Mutation in a GLUTAMATE RECEPTOR-LIKE Gene Confers Resistance to Fusarium Wilt in Gossypium hirsutum"	65	2021	21	21	1355	120	10	1	80	1	"advanced science"	14.1
+"Calculating metalation in cells reveals CobW acquires Co<SUP>II</SUP> for vitamin B12 biosynthesis while related proteins prefer Zn<SUP>II</SUP>"	39	2021	9	17	1519	144	0	1	68	1	"nature communications"	15.7
+"Global inequities and political borders challenge nature conservation under climate change"	73	2021	5	6	1703	90	10	1	73	1	"proceedings of the national academy of sciences of the united states of america"	11.1
+"The Arabidopsis R-SNARE VAMP714 is essential for polarisation of PIN proteins and auxin responses"	10	2021	9	10	1406	97	10	1	75	1	"new phytologist"	8.1
+"Root growth responses to mechanical impedance are regulated by a network of ROS, ethylene and auxin signalling in Arabidopsis"	42	2021	5	7	1216	125	10	1	86	1	"new phytologist"	8.1
+"CYK4 relaxes the bias in the off-axis motion by MKLP1 kinesin-6"	15	2021	10	18	1524	63	0	1	65	1	"communications biology"	5.1
+"Effect of rhizome exposure to contrasting abiotic conditions on the performance of the invasive macrophyte Hedychium coronarium J. Koenig (Zingiberaceae)"	2	2021	4	4	1626	153	10	1	55	1	"plant ecology"	1.7
+"Recent advancement of NGS technologies to detect active transposable elements in plants"	11	2021	4	8	1182	87	0	1	35	0	"genes and genomics"	1.7
+"A robust phylogenomic framework for the calamoid palms"	21	2021	10	12	1146	54	10	1	95	1	"molecular phylogenetics and evolution"	3.6
+"Flock Size Predicts Niche Breadth and Focal Wintering Regions for a Rapidly Declining Boreal-Breeding Passerine, the Rusty Blackbird"	3	2021	5	8	1643	132	10	1	104	1	"diversitybasel"	2.4
+"Unraveling the Genetic Basis for the Rapid Diversification of Male Genitalia between Drosophila Species"	13	2021	11	17	1574	103	10	1	81	1	"molecular biology and evolution"	5.3
+"Structure-functional relationship of cellular retinoic acid-binaing proteins I and II interacting with natural and synthetic ligands"	6	2021	4	5	1520	132	0	1	46	1	"acta crystallographica section dstructural biology"	3.8
+"Integrating Sequence Capture and Restriction Site-Associated DNA Sequencing to Resolve Recent Radiations of Pelagic Seabirds"	22	2021	8	14	1901	124	10	1	141	1	"systematic biology"	5.7
+"Genome-wide macroevolutionary signatures of key innovations in butterflies colonizing new host plants"	54	2021	10	11	1469	101	10	1	189	1	"nature communications"	15.7
+"Gibberellin signaling mediates lateral root inhibition in response to K<SUP>+</SUP>-deprivation"	23	2021	4	4	1501	95	10	1	105	1	"plant physiology"	6.9
+"Monitoring apoptosis in intact cells by high-resolution magic angle spinning <SUP>1</SUP>H NMR spectroscopy"	4	2021	6	7	2179	107	10	1	56	1	"nmr in biomedicine"	2.7
+"Red deer exhibit spatial and temporal responses to hiking activity"	12	2021	6	9	1553	66	6	1	38	1	"wildlife biology"	1.5
+"The impact of immersive exhibit design on visitor behaviour and learning at Chester Zoo, UK"	9	2021	3	4	1772	91	5	0	40	0	"journal of zoo and aquarium research"	0.9
+"Total FLC transcript dynamics from divergent paralogue expression explains flowering diversity in Brassica napus"	32	2021	15	17	1201	112	10	1	72	1	"new phytologist"	8.1
+"Measuring DNA mechanics on the genome scale"	150	2021	15	28	1698	43	5	1	39	1	"nature"	48.5
+"The GhMAP3K62-GhMKK16-GhMPK32 kinase cascade regulates drought tolerance by activating GhEDT1-mediated ABA accumulation in cotton"	24	2023	10	18	2224	129	10	1	59	1	"journal of advanced research"	13
+"Integrating city resilience and mosquito-borne diseases - a multi-site case study from the Resilient Cities Network"	1	2023	12	13	1545	115	8	1	74	1	"cities and health"	2
+"Bullseye Analysis: A Fluorescence Microscopy Technique to Detect Local Changes in Intracellular Reactive Oxygen Species (ROS) Production"	2	2023	5	9	1238	136	4	0	33	1	"microscopy and microanalysis"	3
+"Identification and quantification of ionising radiation-induced oxysterol formation in membranes of lens fibre cells"	3	2023	14	20	1462	116	10	1	123	1	"advances in redox research"	2.7
+"Specific suppression of long terminal repeat retrotransposon mobilization in plants"	4	2023	6	10	1306	83	10	0	58	1	"plant physiology"	6.9
+"Development of a mammalian neurosensory full-thickness skin equivalent and its application to screen sensitizing stimuli"	8	2023	5	7	1421	120	10	1	101	1	"bioengineering and translational medicine"	5.7
+"Museum specimens of a landlocked pinniped reveal recent loss of genetic diversity and unexpected population connections"	6	2023	12	22	1579	119	10	1	82	1	"ecology and evolution"	2.3
+"Anticarcinogenic impact of extracellular vesicles (exosomes) from cord blood stem cells in malignant melanoma: A potential biological treatment"	9	2023	13	14	1770	143	6	0	36	1	"journal of cellular and molecular medicine"	4.2
+"High-resolution sequencing of nine elite upland cotton cultivars uncovers genic variations and breeding improvement targets"	10	2023	9	9	1364	123	10	1	79	0	"plant journal"	5.7
+"FGF signalling is involved in cumulus migration in the common house spider Parasteatoda tepidariorum"	1	2023	5	5	1127	100	10	1	58	1	"developmental biology"	4.1
+"Targeted census of lionfishes (Scorpaenidae) reveals high densities in their native range"	0	2023	6	15	656	89	6	0	24	1	"journal of fish biology"	2.3
+"River fragmentation and barrier impacts on fishes have been greatly underestimated in the upper Mekong River"	30	2023	7	13	1928	108	10	1	72	1	"journal of environmental management"	8.4
+"Anemone bleaching impacts the larval recruitment success of an anemone-associated fish"	3	2023	9	20	1905	86	8	1	45	1	"coral reefs"	3.9
+"Fish diversity decline in the lower Gangetic plains: a victim of multiple stressors"	10	2023	7	8	1793	83	10	1	78	1	"biodiversity and conservation"	3.1
+"Inheritance of seed weight and growth habit in 10 intercross chickpea (Cicer arietinum) nested association mapping populations"	3	2023	6	6	1190	126	9	1	53	1	"plant breeding"	3
+"Entomological impact of mass administration of ivermectin and dihydroartemisinin-piperaquine in The Gambia: a cluster-randomized controlled trial"	6	2022	20	20	2910	145	4	1	52	1	"parasites and vectors"	3.5
+"COVID-19 lockdown highlights impact of recreational activities on the behaviour of coral reef fishes"	2	2022	9	18	1344	100	3	1	37	1	"royal society open science"	2.9
+"Genome-wide identification and expression analysis of MIKC<SUP>C</SUP> genes in rose provide insight into their effects on flower development"	2	2022	7	7	1373	141	8	1	57	1	"frontiers in plant science"	4.8
+"Diversification dynamics in the Neotropics through time, clades, and biogeographic regions"	19	2022	10	16	1352	90	10	1	155	1	"elife"	4.2
+"Wild herbivores enhance resistance to invasion by exotic cacti in an African savanna"	6	2023	18	31	2113	84	10	1	78	1	"journal of ecology"	5.9
+"Genomic analyses of the Linum distyly supergene reveal convergent evolution at the molecular level"	33	2022	19	21	1632	98	10	1	104	1	"current biology"	7.3
+"House screening for malaria control: views and experiences of participants in the RooPfs trial"	6	2022	6	9	2323	94	5	1	36	1	"malaria journal"	3
+"Oligodendroglial macroautophagy is essential for myelin sheath turnover to prevent neurodegeneration and death"	32	2022	10	16	1167	110	10	1	84	1	"cell reports"	6.9
+"Testing enemy release of non-native plants across time and space using herbarium specimens in Norway"	7	2023	4	4	1579	100	9	1	62	1	"journal of ecology"	5.9
+"Naturalized alien floras still carry the legacy of European colonialism"	62	2022	14	20	1387	71	8	1	72	1	"nature ecology and evolution"	14.5
+"Wildlife trade targets colorful birds and threatens the aesthetic value of nature"	21	2022	4	5	1676	81	4	1	52	1	"current biology"	7.3
+"Enhancing the oral and topical insecticidal efficacy of a commercialized spider venom peptide biopesticide via fusion to the carrier snowdrop lectin (Galanthus nivalis agglutinin)"	12	2023	6	8	2075	179	6	1	35	1	"pest management science"	4.2
+"The complex genome and adaptive evolution of polyploid Chinese pepper (Zanthoxylum armatum and Zanthoxylum bungeanum)"	31	2023	21	37	1198	117	10	1	97	1	"plant biotechnology journal"	10.5
+"Destabilization of mutated human PUS3 protein causes intellectual disability"	16	2022	18	19	1453	76	8	1	56	1	"human mutation"	3.7
+"Single-cell RNA-seq reveals fate determination control of an individual fibre cell initiation in cotton (Gossypium hirsutum)"	75	2022	17	17	1289	124	10	1	98	1	"plant biotechnology journal"	10.5
+"PRELP Regulates Cell-Cell Adhesion and EMT and Inhibits Retinoblastoma Progression"	9	2022	16	25	2186	82	8	1	52	1	"cancers"	4.4
+"Large-scale mammal monitoring: The potential of a citizen science camera-trapping project in the United Kingdom"	21	2022	11	14	2321	111	6	1	91	1	"ecological solutions and evidence"	2.6
+"Precision of the GE Lunar Total Body-Less Head Scan for the Measurement of Three-Compartment Body Composition in Athletes"	1	2022	6	12	2261	121	9	0	29	1	"journal of clinical densitometry"	2.6
+"Investigation into the effect of skin tone modulators and exogenous stress on skin pigmentation utilizing a novel bioengineered skin equivalent"	12	2023	7	8	1382	143	10	1	88	1	"bioengineering and translational medicine"	5.7
+"TraB family proteins are components of ER-mitochondrial contact sites and regulate ER-mitochondrial interactions and mitophagy"	41	2022	10	15	1238	126	10	1	78	1	"nature communications"	15.7
+"Protein metalation in a nutshell"	22	2023	2	4	881	32	10	1	81	1	"febs letters"	3
+"Gliotransmission of D-serine promotes thirst-directed behaviors in Drosophila"	25	2022	8	10	1201	77	10	1	165	1	"current biology"	7.3
+"Allophycocyanin A is a carbon dioxide receptor in the cyanobacterial phycobilisome"	6	2022	13	18	1134	82	8	1	42	1	"nature communications"	15.7
+"Amphotericin B resistance in Leishmania mexicana: Alterations to sterol metabolism and oxidative stress response"	24	2022	11	17	1596	112	10	1	174	1	"plos neglected tropical diseases"	3.4
+"Metalation calculators for E. coli strain JM109 (DE3): aerobic, anaerobic, and hydrogen peroxide exposed cells cultured in LB media"	19	2022	6	10	1776	131	10	1	44	1	"metallomics"	2.9
+"Evolution and Biogeographic History of Rubyspot Damselflies (Hetaerininae: Calopterygidae: Odonata)"	14	2022	12	16	1650	99	10	1	64	1	"diversitybasel"	2.4
+"Phylogenetic composition of native island floras influences naturalized alien species richness"	6	2022	16	30	2207	94	8	1	79	1	"ecography"	4.8
+"Disruption of transcription factor RhMYB123 causes the transformation of stamen to malformed petal in rose (Rosa hybrida)"	7	2022	11	11	1739	121	10	1	43	0	"plant cell reports"	4.5
+"GhTCE1-GhTCEE1 dimers regulate transcriptional reprogramming during wound-induced callus formation in cotton"	17	2022	10	10	1819	108	10	1	64	1	"plant cell"	11.6
+"The role of phylogenetic relatedness on alien plant success depends on the stage of invasion"	33	2022	12	19	1501	92	10	1	86	1	"nature plants"	13.6
+"Early onset of senescence and imbalanced epidermal homeostasis across the decades in photoexposed human skin: Fingerprints of inflammaging"	13	2022	17	18	1784	138	10	0	66	1	"experimental dermatology"	3.5
+"A comprehensive structural analysis of the ATPase domain of human DNA topoisomerase II beta bound to AMPPNP, ADP, and the bisdioxopiperazine, ICRF193"	15	2022	6	6	984	149	10	1	86	1	"structure"	4.3
+"Genome Sequencing of up to 6,000-Year-Old Citrullus Seeds Reveals Use of a Bitter-Fleshed Species Prior to Watermelon Domestication"	8	2022	12	14	1509	131	10	1	75	1	"molecular biology and evolution"	5.3
+"Insular nestling growth and its relationship to parental care effort in Silvereyes, Zosterops lateralis"	0	2022	5	7	1715	103	10	1	51	1	"emuaustral ornithology"	1.1
+"Projected climate change impacts on the phylogenetic diversity of the world's terrestrial birds: more than species numbers"	10	2022	8	11	1420	122	6	0	53	1	"proceedings of the royal society bbiological sciences"	3.5
+"Peptide-Based Coacervate-Core Vesicles with Semipermeable Membranes"	70	2022	5	6	1437	67	10	1	60	1	"advanced materials"	26.8
+"Capacity of countries to reduce biological invasions"	16	2023	18	26	2224	52	8	1	64	1	"sustainability science"	5.3
+"Light regulates xylem cell differentiation via PIF in Arabidopsis"	14	2022	5	6	1072	65	7	1	44	1	"cell reports"	6.9
+"Integration of mark-recapture and acoustic detections for unbiased population estimation in animal communities"	5	2022	8	17	1456	110	5	1	28	1	"ecology"	4.3
+"A recurrent variant in LIM2 causes an isolated congenital sutural/lamellar cataract in a Japanese family"	5	2022	7	12	1031	104	8	1	37	1	"ophthalmic genetics"	1
+"Assessing the impact of a novel house design on the incidence of malaria in children in rural Africa: study protocol for a household-cluster randomized controlled superiority trial"	11	2022	14	19	1792	180	6	1	42	1	"trials"	2
+"Greater chemical signaling in root exudates enhances soil mutualistic associations in invasive plants compared to natives"	61	2022	8	8	1207	121	10	1	78	1	"new phytologist"	8.1
+"Amplification of LTRs of extrachromosomal linear DNAs (ALE-seq) identifies two active Oryco LTR retrotransposons in the rice cultivar Dongjin"	1	2022	7	7	1178	141	3	1	51	1	"mobile dna"	3.1
+"Skeletal muscle function underpins muscle spindle abundance"	12	2022	4	4	1449	59	5	1	47	1	"proceedings of the royal society bbiological sciences"	3.5
+"A Potential Role of Keratinocyte-Derived Bilirubin in Human Skin Yellowness and Its Amelioration by Sucrose Laurate/Dilaurate"	11	2022	11	11	1394	125	8	1	39	1	"international journal of molecular sciences"	4.9
+"Private Facial Prediagnosis as an Edge Service for Parkinson's DBS Treatment Valuation"	11	2022	6	7	1474	86	4	1	46	1	"ieee journal of biomedical and health informatics"	6.8
+"Spatial and temporal variations in interspecific interaction: impact of a recreational landscape"	3	2022	6	9	2036	96	10	0	58	1	"european journal of wildlife research"	2
+"Extracellular ATP targets Arabidopsis RIBONUCLEASE 1 to suppress mycotoxin stress-induced cell death"	6	2022	6	6	1422	100	10	1	77	1	"new phytologist"	8.1
+"Carol's journey in critical care: An Enlighten Project case study"	1	2022	6	6	1195	65	0	0	10	1	"trends in anaesthesia and critical care"	0.26
+"The conjugation of SUMO to the transcription factor MYC2 functions in blue light-mediated seedling development in Arabidopsis"	20	2022	8	9	1492	125	10	1	50	1	"plant cell"	11.6
+"A widespread family of WYL-domain transcriptional regulators co-localizes with diverse phage defence systems and islands"	28	2022	7	8	1369	120	9	1	64	1	"nucleic acids research"	13.1
+"CPR-C4 is a highly conserved novel protease from the Candidate Phyla Radiation with remote structural homology to human vasohibins"	3	2022	4	5	1202	130	9	1	62	1	"journal of biological chemistry"	3.9
+"Alterations in Bacterial Metabolism Contribute to the Lifespan Extension Exerted by Guarana in Caenorhabditis elegans"	4	2022	8	10	1368	117	10	1	61	1	"nutrients"	5
+"Streptococcus pyogenes Hijacks Host Glutathione for Growth and Innate Immune Evasion"	20	2022	9	15	2179	84	10	1	88	1	"mbio"	4.7
+"Red deer behavioural response to hiking activity: A study using camera traps"	6	2022	6	9	1794	76	10	0	54	1	"journal of zoology"	1.6
+"Slippery customers for conservation: Distribution and decline of anguillid eels in South Africa"	6	2022	6	7	1850	95	8	1	81	1	"aquatic conservationmarine and freshwater ecosystems"	2.2
+"Skin microbiome alters attractiveness to Anopheles mosquitoes"	16	2022	15	15	1618	61	6	1	49	1	"bmc microbiology"	4.2
+"Particle detection and tracking with DNA"	4	2022	11	14	1548	40	10	1	118	1	"european physical journal c"	4.8
+"Climate change, fire return intervals and the growing risk of permanent forest loss in boreal Eurasia"	31	2022	9	11	948	101	10	1	130	1	"science of the total environment"	8
+"Combining in vitro and in vivo screening to identify efficient Pseudomonas biocontrol strains against the phytopathogenic bacterium Ralstonia solanacearum"	22	2022	4	5	1490	154	10	1	72	1	"microbiologyopen"	4.6
+"Abundance and accessibility of forage for reindeer in forests of Northern Sweden: Impacts of landscape and winter climate regime"	6	2022	2	2	1604	128	10	1	79	1	"ecology and evolution"	2.3
+"The Quantitative Genetics of Flowering Traits in Wide Crosses of Chickpea"	7	2022	6	6	1752	73	10	1	57	1	"agriculturebasel"	3.6
+"Phenotypical Screening on Neuronal Plasticity in Hippocampal-Prefrontal Cortex Connectivity Reveals an Antipsychotic with a Novel Profile"	3	2022	19	28	992	137	10	1	71	1	"cells"	6.6
+"Plant growth promotion by the interaction of a noval synthetic small molecule with GA-DELLA function"	4	2022	4	5	1590	100	10	1	47	1	"plant direct"	2.3
+"Mystery revisited: Is nocturnal colored nectar a nonadaptive floral trait?"	6	2022	6	9	0	74	2	1	12	0	"ecology"	4.3
+"Using trained dogs and organic semi-conducting sensors to identify asymptomatic and mild SARS-CoV-2 infections: an observational study"	18	2022	29	31	1916	134	1	1	29	1	"journal of travel medicine"	6.4
+"Ecosystem effects of invasive crayfish increase with crayfish density"	10	2022	4	7	2225	69	10	1	99	1	"freshwater biology"	2.7
+"Votucalis, a Novel Centrally Sparing Histamine-Binding Protein, Attenuates Histaminergic Itch and Neuropathic Pain in Mice"	2	2022	9	13	2317	122	10	1	59	1	"frontiers in pharmacology"	4.8
+"House design and risk of malaria, acute respiratory infection and gastrointestinal illness in Uganda: A cohort study"	5	2022	19	23	2029	116	3	1	46	1	"plos global public health"	2.5
+"Cluster analyses of the TCGA and a TMA dataset using the coexpression of HSP27 and CRYAB improves alignment with clinical-pathological parameters of breast cancer and suggests different epichaperome influences for each sHSP"	4	2022	11	17	1554	223	10	1	73	1	"cell stress and chaperones"	3.2
+"Illuminating Host-Parasite Interaction at the Cellular and Subcellular Levels with Infrared Microspectroscopy"	2	2022	12	16	1492	109	3	1	35	1	"cells"	6.6
+"Overexpression of phospholipid: diacylglycerol acyltransferase in Brassica napus results in changes in lipid metabolism and oil accumulation"	12	2022	9	9	1509	140	10	1	68	1	"biochemical journal"	4.3
+"Transgenic manipulation of triacylglycerol biosynthetic enzymes in B. napus alters lipid-associated gene expression and lipid metabolism"	6	2022	12	12	1314	136	10	1	65	1	"scientific reports"	4.6
+"The suppressor of copper sensitivity protein C from Caulobacter crescentus is a trimeric disulfide isomerase that binds copper(I) with subpicomolar affinity"	4	2022	10	15	1982	156	10	1	70	1	"acta crystallographica section dstructural biology"	3.8
+"Global impacts of climate change on avian functional diversity"	49	2022	8	13	1041	62	10	1	96	1	"ecology letters"	7.9
+"UK Government Policy and the Transition to a Circular Nutrient Economy"	10	2022	8	8	1560	70	10	1	83	1	"sustainability"	3.3
+"A case study of illegal fishing causes during seasonal fishery closure in Kaptai Lake, Bangladesh"	6	2022	4	4	1305	97	9	0	51	1	"fisheries management and ecology"	2
+"A framework for climate change adaptation indicators for the natural environment"	39	2022	18	23	1397	80	10	1	106	1	"ecological indicators"	6.9
+"Introducing the combined atlas framework for large-scale web-based data visualization: The GloNAF atlas of plant invasion"	2	2022	12	17	1536	121	3	1	39	1	"methods in ecology and evolution"	6.2
+"Degradation of de-esterified pctin/homogalacturonan by the polygalacturonase GhNSP is necessary for pollen exine formation and male fertility in cotton"	17	2022	18	18	1449	151	10	1	46	1	"plant biotechnology journal"	10.5
+"Development of an efficient and precise adenine base editor (ABE) with expanded target range in allotetraploid cotton (Gossypium hirsutum)"	44	2022	17	18	2127	138	4	1	66	1	"bmc biology"	4.5
+"Water-related innovations in land plants evolved by different patterns of gene cooption and novelty"	26	2022	3	6	1234	99	10	1	86	1	"new phytologist"	8.1
+"The effect of light and ventilation on house entry by Anopheles arabiensis sampled using light traps in Tanzania: an experimental hut study"	9	2022	9	13	1923	139	5	1	41	1	"malaria journal"	3
+"Dynamic 3D genome architecture of cotton fiber reveals subgenome-coordinated chromatin topology for 4-staged single-cell differentiation"	30	2022	11	11	1490	136	10	1	88	1	"genome biology"	9.4
+"Strong and lasting impacts of past global warming on baleen whales and their prey"	18	2022	37	48	2211	81	10	1	125	1	"global change biology"	12
+"Regulation of Eye Determination and Regionalization in the Spider Parasteatoda tepidariorum"	10	2022	4	5	1362	91	10	1	58	1	"cells"	6.6
+"Transcriptome-Wide Identification of Coding and Noncoding RNA-Binding Proteins Defines the Comprehensive RNA Interactome of Leishmania mexicana"	7	2022	6	6	3599	143	10	1	65	1	"microbiology spectrum"	3.8
+"CNS-Sparing Histamine H3 Receptor Antagonist as a Candidate to Prevent the Diabetes-Associated Gastrointestinal Symptoms"	7	2022	10	11	1442	120	10	1	54	1	"biomolecules"	4.8
+"Reading clay: The temporal and transformative potential of clay in contemporary scientific practice"	2	2023	3	4	1191	99	1	0	73	1	"journal of material culture"	0.9
+"GCH1 Deficiency Activates Brain Innate Immune Response and Impairs Tyrosine Hydroxylase Homeostasis"	19	2022	18	29	1381	99	10	1	66	1	"journal of neuroscience"	4
+"Risk of Plasmodium falciparum infection in south-west Burkina Faso: potential impact of expanding eligibility for seasonal malaria chemoprevention"	12	2022	17	20	1843	146	3	1	46	1	"scientific reports"	4.6
+"Climate Sensitivity and Ecoclimate Sensitivity: Theory, Usage, and Past Implications for the Future Biospheric Responses"	10	2022	3	5	1880	120	10	1	132	1	"current climate change reports"	10.3
+"Personality, density and habitat drive the dispersal of invasive crayfish"	38	2022	4	7	1502	73	10	0	91	1	"scientific reports"	4.6
+"The importance of direct and indirect trophic interactions in determining the presence of a locally rare day-flying moth"	0	2022	6	7	1730	120	10	1	61	1	"oecologia"	2.3
+"Convergent cross-species pro-cognitive effects of RGH-235, a new potent and selective histamine H3 receptor antagonist/inverse agonist"	2	2022	19	21	1631	134	10	1	68	0	"european journal of pharmacology"	4.7
+"Crystal structure of the BREX phage defence protein BrxA"	9	2022	3	3	1173	56	7	1	41	1	"current research in structural biology"	2.5
+"Robust Brain Age Estimation Based on sMRI via Nonlinear Age-Adaptive Ensemble Learning"	8	2022	10	12	1973	86	8	1	75	1	"ieee transactions on neural systems and rehabilitation engineering"	5.2
+"Palaeoceanographic changes in the late Pliocene promoted rapid diversification in pelagic seabirds"	8	2022	8	14	2145	98	10	1	146	1	"journal of biogeography"	3.6
+"Competitive Displacement and Agonistic Character Displacement, or the Ghost of Interference Competition"	1	2024	3	3	1214	103	10	1	82	1	"american naturalist"	2.7
+"The major inducible small heat shock protein HSP20-3 in the tardigrade Ramazzottius varieornatus forms filament-like structures and is an active chaperone"	5	2024	6	8	1754	154	9	1	99	1	"cell stress and chaperones"	3.2
+"Genomic insights and advanced machine learning: characterizing autism spectrum disorder biomarkers and genetic interactions"	9	2024	10	11	1504	123	10	1	72	1	"metabolic brain disease"	3.5
+"Toxin release by conditional remodelling of ParDE1 from Mycobacterium tuberculosis leads to gyrase inhibition"	6	2024	6	6	1407	109	10	1	75	1	"nucleic acids research"	13.1
+"Fewer pests and more ecosystem service-providing arthropods in shady African cocoa farms: Insights from a data integration study"	6	2024	8	19	2096	128	5	1	52	1	"journal of applied ecology"	4.8
+"The impact of the sequence-dependent physical properties of DNA on chromatin dynamics"	5	2023	2	2	662	85	10	1	64	1	"current opinion in structural biology"	2.5
+"Niche differentiation, reproductive interference, and range expansion"	6	2024	3	4	1598	69	10	1	124	1	"ecology letters"	7.9
+"Biogeography and global flows of 100 major alien fungal and fungus-like oomycete pathogens"	4	2024	21	34	2260	90	10	1	142	1	"journal of biogeography"	3.6
+"Evaluation of the anti-nociceptive profile of essential oil from Melissa officinalis L. (lemon balm) in acute and chronic pain models"	4	2024	8	11	2253	133	10	1	84	0	"journal of ethnopharmacology"	5.4
+"The m<SUP>6</SUP>A reader ECT1 drives mRNA sequestration to dampen salicylic acid-dependent stress responses in Arabidopsis"	41	2024	14	19	1203	123	10	1	72	1	"plant cell"	11.6
+"A chromosome-level genome assembly for the smoky rubyspot damselfly (Hetaerina titia)"	2	2024	8	8	1138	85	2	1	41	1	"journal of heredity"	2.5
+"Using energy to go downhill-a genoprotective role for ATPase activity in DNA topoisomerase II"	5	2024	6	10	1348	93	10	1	48	1	"nucleic acids research"	13.1
+"m<SUP>6</SUP>A RNA demethylase AtALKBH9B promotes mobilization of a heat-activated long terminal repeat retrotransposon in Arabidopsis"	16	2023	10	22	1018	134	10	1	76	1	"science advances"	12.5
+"Kinship study reveals stable non-kin-based associations in a medium-sized delphinid"	0	2023	8	11	2247	83	10	1	101	0	"behavioral ecology and sociobiology"	1.9
+"Naturalizations have led to homogenization of the Malesian flora in the Anthropocene"	1	2024	16	22	2144	84	10	1	115	1	"journal of biogeography"	3.6
+"Attenuation of Vanadium-Induced Neurotoxicity in Rat Hippocampal Slices (In Vitro) and Mice (In Vivo) by ZA-II-05, a Novel NMDA-Receptor Antagonist"	3	2023	11	11	1557	147	10	1	79	1	"international journal of molecular sciences"	4.9
+"Why cuckoos remove host eggs: Biting eggs facilitates faster parasitic egg-laying"	0	2023	5	7	1785	81	4	1	40	1	"ecology and evolution"	2.3
+"Construction of Host Plant Insect-Resistance Mutant Library by High-Throughput CRISPR/Cas9 System and Identification of A Broad-Spectrum Insect Resistance Gene"	39	2024	29	31	2070	159	10	1	61	1	"advanced science"	14.1
+"The CARBON CATABOLITE REPRESSION 4A-mediated RNA deadenylation pathway acts on the transposon RNAs that are not regulated by small RNAs"	2	2024	5	9	1265	135	6	1	56	1	"new phytologist"	8.1
+"Understanding reticence to occupy free , novel-design homes: A qualitative study in Mtwara, Southeast Tanzania"	2	2023	13	19	1309	110	1	1	23	1	"plos global public health"	2.5
+"The redox-responsive roles of intermediate filaments in cellular stress detection, integration and mitigation"	7	2024	2	4	1108	109	9	1	103	1	"current opinion in cell biology"	4.3
+"Aristolochia mimics stink bugs to repel vertebrate herbivores via TRPA1 activation"	2	2024	7	12	1363	82	6	1	47	0	"new phytologist"	8.1
+"Single-Cell Transcriptome Atlas and Regulatory Dynamics in Developing Cotton Anthers"	21	2024	12	22	1795	84	10	1	91	1	"advanced science"	14.1
+"Transposable element-initiated enhancer-like elements generate the subgenome-biased spike specificity of polyploid wheat"	4	2023	20	42	1159	120	10	1	81	1	"nature communications"	15.7
+"Polyethyleneimine-coated MXene quantum dots improve cotton tolerance to Verticillium dahliae by maintaining ROS homeostasis"	28	2023	19	35	1377	123	7	1	50	1	"nature communications"	15.7
+"Where to now with the evolutionarily significant unit?"	24	2023	1	1	850	54	9	0	62	1	"trends in ecology and evolution"	17.3
+"Mis-regulation of Zn and Mn homeostasis is a key phenotype of Cu stress in Streptococcus pyogenes"	5	2023	7	7	1376	97	10	1	47	1	"metallomics"	2.9
+"Macrobehaviour: behavioural variation across space, time, and taxa"	12	2023	4	5	867	66	10	1	81	1	"trends in ecology and evolution"	17.3
+"Rapid measurement of ageing by automated monitoring of movement of C. elegans populations"	7	2024	5	7	1378	89	2	1	36	1	"geroscience"	5.4
+"In vitro maturation of NiSOD reveals a role for cytoplasmic histidine in processing and metalation"	4	2023	5	8	974	98	10	1	62	1	"metallomics"	2.9
+"Development of a novel in vitro strategy to understand the impact of shaving on skin health: combining tape strip exfoliation and human skin equivalent technology"	3	2023	10	11	1852	162	9	1	53	1	"frontiers in medicine"	3.5
+"Toxoplasma ceramide synthases: Gene duplication, functional divergence, and roles in parasite fitness"	3	2023	7	9	1708	101	7	1	62	1	"faseb journal"	4.2
+"Same but different - pseudo-pectin in the charophytic alga Chlorokybus atmophyticus"	6	2023	5	5	2130	83	10	1	64	1	"physiologia plantarum"	3.2
+"Inhibition of HSP90 distinctively modulates the global phosphoproteome of Leishmania mexicana developmental stages"	4	2023	5	6	2145	114	7	1	40	1	"microbiology spectrum"	3.8
+"The elicitor VP2 from Verticillium dahliae triggers defence response in cotton"	17	2024	13	20	1294	78	10	1	67	1	"plant biotechnology journal"	10.5
+"Chase-away evolution maintains imperfect mimicry in a brood parasite-host system despite rapid evolution of mimics"	4	2023	11	15	1036	114	0	1	21	1	"nature ecology and evolution"	14.5
+"Regulatory controls of duplicated gene expression during fiber development in allotetraploid cotton"	39	2023	30	30	1173	99	7	1	65	1	"nature genetics"	29.8
+"Over 200,000 kilometers of free-flowing river habitat in Europe is altered due to impoundments"	25	2023	29	35	1566	94	7	1	70	1	"nature communications"	15.7
+"The poleward naturalization of intracontinental alien plants"	7	2023	15	24	1204	60	10	1	66	1	"science advances"	12.5
+"Reduction-cleavable desferrioxamine B pulldown system enriches Ni(<sc>ii</sc>)-superoxide dismutase from a Streptomyces proteome"	1	2023	8	10	1520	128	10	1	59	1	"rsc chemical biology"	3.1
+"Impact of the Physical Cellular Microenvironment on the Structure and Function of a Model Hepatocyte Cell Line for Drug Toxicity Applications"	2	2023	9	10	1322	141	7	1	49	1	"cells"	6.6
+"Production of Metallic Alloy Nanowires and Particles Templated Using Tomato Mosaic Virus (ToMV)"	1	2023	4	9	824	95	10	1	46	1	"nanomaterials"	4.3
+"A method for assaying DNA flexibility"	1	2023	2	3	1348	37	4	1	25	1	"methods"	4.5
+"Diverse Durham collection phages demonstrate complex BREX defense responses"	7	2023	19	21	2247	75	6	1	66	1	"applied and environmental microbiology"	3.7
+"The antibacterial activity of a photoactivatable diarylacetylene against Gram-positive bacteria"	0	2023	12	16	934	95	3	1	32	1	"frontiers in microbiology"	6.4
+"NET4 and RabG3 link actin to the tonoplast and facilitate cytoskeletal remodelling during stomatal immunity"	5	2023	16	18	1401	107	10	1	74	1	"nature communications"	15.7
+"The chromosome-scale reference genome of mirid bugs (Adelphocoris suturalis) genome provides insights into omnivory, insecticide resistance, and survival adaptation"	3	2023	21	21	1802	164	10	1	93	1	"bmc biology"	4.5
+"Structural and biochemical characterisation of the N-carbamoyl-β-alanine amidohydrolase from Rhizobium radiobacter MDC 8606"	1	2023	15	16	1413	123	10	1	57	1	"febs journal"	3.1
+"Disruption of the inositol phosphorylceramide synthase gene affects Trypanosoma cruzi differentiation and infection capacity"	6	2023	12	15	1555	124	10	1	57	1	"plos neglected tropical diseases"	3.4
+"First record of the introduced ladybird beetle, Coccinella undecimpunctata Linnaeus (1758), on South Georgia (sub-Antarctic)"	1	2023	6	10	981	124	4	1	43	1	"ecology and evolution"	2.3
+"Single-cell resolution analysis reveals the preparation for reprogramming the fate of stem cell niche in cotton lateral meristem"	35	2023	15	15	1498	128	10	1	96	1	"genome biology"	9.4
+"Heterologous production of the insecticidal pea seed albumin PA1 protein by Pichia pastoris and protein engineering to potentiate aphicidal activity via fusion to snowdrop lectin Galanthus nivalis agglutinin; GNA)"	2	2023	6	8	2382	213	10	1	42	1	"microbial cell factories"	5.2
+"MenT nucleotidyltransferase toxins extend tRNA acceptor stems and can be inhibited by asymmetrical antitoxin binding"	6	2023	10	9	1220	116	7	1	81	1	"nature communications"	15.7
+"Climatic stability and geological history shape global centers of neo- and paleoendemism in seed plants"	28	2023	11	17	1904	103	10	1	79	1	"proceedings of the national academy of sciences of the united states of america"	11.1
+"Allelic compatibility in plant immune receptors facilitates engineering of new effector recognition specificities"	13	2023	13	21	2226	113	6	1	68	1	"plant cell"	11.6
+"Exo84c interacts with VAP27 to regulate exocytotic compartment degradation and stigma senescence"	9	2023	9	16	1620	96	10	1	71	1	"nature communications"	15.7
+"Evaluation of cataract formation in fish exposed to environmental radiation at Chernobyl and Fukushima"	6	2023	19	20	1676	102	10	1	73	1	"science of the total environment"	8
+"Assessment of Toxoplasma gondii lytic cycle and the impact of a gene deletion using 3D label-free optical diffraction holotomography"	3	2023	4	4	879	132	0	1	21	1	"frontiers in cellular and infection microbiology"	4.7
+"Catchment-wide interactive effects of anthropogenic structures and river levels on fish spawning migrations"	3	2023	10	12	1758	107	10	1	85	1	"anthropocene"	3.3
+"Local colonisations and extinctions of European birds are poorly explained by changes in climate suitability"	29	2023	71	93	1406	108	10	1	93	1	"nature communications"	15.7
+"Control of nutrient metal availability during host-microbe interactions: beyond nutritional immunity"	3	2023	1	1	678	100	3	1	42	1	"journal of biological inorganic chemistry"	5.1
+"Drivers of the changing abundance of European birds at two spatial scales"	24	2023	13	14	1448	73	7	0	75	1	"philosophical transactions of the royal society bbiological sciences"	4.7
+"Small genome size and variation in ploidy levels support the naturalization of vascular plants but constrain their invasive spread"	19	2023	13	20	1149	130	10	1	112	1	"new phytologist"	8.1
+"Not all farms are created equal: Shady African cocoa farms promote a richer bat fauna"	10	2023	9	22	1659	85	10	1	83	1	"biological conservation"	4.4
+"Naturally mutagenic sequence diversity in a human type II topoisomerase"	5	2023	8	12	1515	71	10	1	48	1	"proceedings of the national academy of sciences of the united states of america"	11.1
+"Multimorbidity due to novel pathogenic variants in the WFS1/RP1/NOD2 genes: autosomal dominant congenital lamellar cataract, retinitis pigmentosa and Crohn's disease in a British family"	3	2023	5	8	972	185	4	1	34	1	"bmj open ophthalmology"	2.2
+"A camera trap method for estimating target densities of grey squirrels to inform wildlife management applications"	1	2023	5	6	2242	113	5	1	46	1	"frontiers in ecology and evolution"	4.5
+"Ecological barriers mediate spatiotemporal shifts of bird communities at a continental scale"	18	2023	50	62	1200	92	10	1	63	1	"proceedings of the national academy of sciences of the united states of america"	11.1
+"Gaps and weaknesses in the global protected area network for safeguarding at-risk species"	17	2023	4	5	935	89	2	1	56	1	"science advances"	12.5
+"Independent Membrane Binding Properties of the Caspase Generated Fragments of the Beaded Filament Structural Protein 1 (BFSP1) Involves an Amphipathic Helix"	2	2023	12	23	1510	156	10	1	87	1	"cells"	6.6
+"The novel anti-phage system Shield co-opts an RmuC domain to mediate phage defense across Pseudomonas species"	9	2023	9	10	2429	109	4	1	64	1	"plos genetics"	3.7
+"Cysteine synthase: multiple structures of a key enzyme in cysteine synthesis and a potential drug target for Chagas disease and leishmaniasis"	5	2023	5	5	1730	141	10	1	65	1	"acta crystallographica section dstructural biology"	3.8
+"Two centuries of spatial and temporal dynamics of freshwater fish introductions"	12	2023	7	10	2158	79	7	1	84	1	"global ecology and biogeography"	6
+"Restriction-modification systems have shaped the evolution and distribution of plasmids across bacteria"	39	2023	3	4	1238	103	5	0	57	1	"nucleic acids research"	13.1
+"Pain through the perspective of art and creativity: insights from the Unmasking Pain project"	7	2023	12	14	1504	92	4	1	39	1	"frontiers in pain research"	2.7
+"A bending rigidity parameter for stress granule condensates"	19	2023	7	13	1067	59	4	1	69	1	"science advances"	12.5
+"Development of abnormalities at the neuromuscular junction in the SOD1-G93A mouse model of ALS: dysfunction then disruption of postsynaptic structure precede overt motor symptoms"	10	2023	7	7	2276	178	6	1	44	1	"frontiers in molecular neuroscience"	3.8
+"Removing Human Bottlenecks in Bird Classification Using Camera Trap Images and Deep Learning"	14	2023	10	10	1613	92	1	1	34	1	"remote sensing"	4.1
+"Two Distinct Thermodynamic Gradients for Cellular Metalation of Vitamin B12"	7	2023	7	13	1598	75	10	1	34	1	"jacs au"	8.7
+"Acoustic telemetry informs conditional capture probability of an anadromous fish"	1	2023	9	11	2014	80	9	1	56	1	"fisheries research"	2.3
+"The impact of land use on non-native species incidence and number in local assemblages worldwide"	34	2023	24	36	1358	96	8	1	68	1	"nature communications"	15.7
+"Effect of passive and active ventilation on malaria mosquito house entry and human comfort: an experimental study in rural Gambia"	3	2023	11	14	1357	129	7	0	39	1	"journal of the royal society interface"	3.5
+"Highlight Induced Transcriptional Priming against a Subsequent Drought Stress in Arabidopsis thaliana"	7	2023	5	5	1494	101	10	1	79	1	"international journal of molecular sciences"	4.9
+"Estimating mesocarnivore abundance on commercial farmland using distance sampling with camera traps"	3	2023	3	7	2021	99	5	1	66	1	"ecological solutions and evidence"	2.6
+"MERISTEM-DEFECTIVE regulates the balance between stemness and differentiation in the root meristem through RNA splicing control"	5	2023	14	14	1121	127	10	1	51	1	"development"	3.6
+"Low-temperature and circadian signals are integrated by the sigma factor SIG5"	16	2023	16	20	1197	77	10	1	100	1	"nature plants"	13.6
+"The neuroecology of olfaction in bees"	8	2023	5	5	595	37	10	1	153	1	"current opinion in insect science"	4.8
+"Effect of natural antibacterial clays against single biofilm formation by Staphylococcus aureus and Salmonella Typhimurium bacteria on a stainless-steel surface"	9	2023	8	9	1941	160	7	1	63	0	"international journal of food microbiology"	5.2
+"dynamicSDM: An R package for species geographical distribution and abundance modelling at high spatiotemporal resolution"	11	2023	6	6	1321	120	1	1	34	1	"methods in ecology and evolution"	6.2
+"N6-methyladenosine RNA modification regulates cotton drought response in a Ca<SUP>2+</SUP> and ABA-dependent manner"	34	2023	12	12	1822	115	9	1	72	1	"plant biotechnology journal"	10.5
+"Genomics reveals the role of admixture in the evolution of structure among sperm whale populations within the Mediterranean Sea"	8	2023	20	25	1961	127	10	1	145	1	"molecular ecology"	4.5
+"Assessing the effect of interpretation design traits on zoo visitor engagement"	4	2023	6	8	1590	78	8	0	75	0	"zoo biology"	1.4
+"Coapplication of water treatment residual and compost for increased phosphorus availability in arable sandy soils"	0	2023	11	12	1955	113	10	1	89	1	"journal of sustainable agriculture and environment"	3.6
+"AmiP from hyperthermophilic Thermus parvatiensis prophage is a thermoactive and ultrathermostable peptidoglycan lytic amidase"	2	2023	14	14	1694	125	10	1	89	1	"protein science"	4.5
+"An X-Domain Phosphoinositide Phospholipase C (PI-PLC-like) of Trypanosoma brucei Has a Surface Localization and Is Essential for Proliferation"	0	2023	7	11	1079	142	10	1	58	1	"pathogens"	3.3
+"Salivary Antimicrobial Peptide Histatin-5 Does Not Display Zn(II)-Dependent or -Independent Activity against Streptococci"	8	2023	10	10	1665	121	9	1	87	1	"acs infectious diseases"	3.8
+"Understanding the impact of barriers to onward migration; a novel approach using translocated fish"	8	2023	9	12	2196	98	10	1	74	1	"journal of environmental management"	8.4
+"Cell wall fucosylation in Arabidopsis influences control of leaf water loss and alters stomatal development and mechanical properties"	8	2023	8	9	1735	133	10	1	62	1	"journal of experimental botany"	5.7
+"The association between muscle architecture and muscle spindle abundance"	7	2023	4	5	1438	72	8	1	52	1	"scientific reports"	4.6
+"Characterisation of the role and regulation of Ultrabithorax in sculpting fine-scale leg morphology"	3	2023	3	3	1552	99	10	1	81	1	"frontiers in cell and developmental biology"	4.3
+"Invasive vermiculated sailfin catfish (Pterygoplichthys disjunctivus) has an impact on highly valued native fish species"	15	2023	7	8	1768	120	10	0	95	0	"biological invasions"	2.6
+"MKKK20 works as an upstream triple-kinase of MKK3-MPK6-MYC2 module in Arabidopsis seedling development"	8	2023	9	12	1016	102	10	1	61	1	"iscience"	4.1
+"Widespread southern elephant seal occupation of the Victoria land coast implies a warmer-than-present Ross Sea in the mid-to-late Holocene"	9	2023	7	10	2380	138	10	1	94	1	"quaternary science reviews"	3.3
+"Quantitative morphometric analysis of intrinsic and extrinsic skin ageing in individuals with Fitzpatrick skin types II-III"	8	2023	15	17	1722	123	5	1	38	1	"experimental dermatology"	3.5
+"GhWRKY41 forms a positive feedback regulation loop and increases cotton defence response against Verticillium dahliae by regulating phenylpropanoid metabolism"	75	2023	15	22	1476	158	10	1	80	1	"plant biotechnology journal"	10.5
+"Sources of Variation in Reciprocal Herkogamy in the Distyly Floral Syndrome of Linum tenue (Linaceae)"	3	2023	5	7	1534	101	10	1	81	1	"international journal of plant sciences"	1.6
+"Evolution of pathogenicity-associated genes in Rhizoctonia solani AG1-IA by genome duplication and transposon-mediated gene function alterations"	16	2023	14	15	1840	144	10	0	96	1	"bmc biology"	4.5
+"Inheritance of Early and Late Ascochyta Blight Resistance in Wide Crosses of Chickpea"	4	2023	4	4	1392	85	7	1	39	1	"genes"	2.8
+"SUMO/deSUMOylation of the BRI1 brassinosteroid receptor modulates plant growth responses to temperature"	11	2023	7	7	1225	103	10	1	74	1	"proceedings of the national academy of sciences of the united states of america"	11.1
+"Modelling fine scale route choice of upstream migrating fish as they approach an instream structure"	9	2023	5	6	1745	99	10	1	79	1	"ecological modelling"	3.2
+"The naturalized vascular flora of Malesia"	11	2023	16	19	2057	41	5	0	84	1	"biological invasions"	2.6
+"Model selection in occupancy models: Inference versus prediction"	14	2023	5	5	2183	64	3	1	44	1	"ecology"	4.3
+"Global patterns of climate change impacts on desert bird communities"	31	2023	10	15	1384	68	8	1	61	1	"nature communications"	15.7
+"Near atmospheric carbon dioxide activates plant ubiquitin cross-linking"	3	2023	2	3	1228	71	6	1	58	1	"bba advances"	3.1
+"A qualitative exploration of knowledge of Chagas disease among adolescents in rural Ecuador br"	1	2023	5	9	2403	94	1	0	34	1	"rural and remote health"	2.5
+"Modulation of the Nogo signaling pathway to overcome amyloid-β-mediated neurite inhibition in human pluripotent stem cell-derived neurites"	0	2025	2	3	2079	138	10	1	54	1	"neural regeneration research"	6.7
+"Disruption of Epithelial Barrier Integrity via Altered GILZ/c-Rel/RACK1 Signaling in Inflammatory Bowel Disease"	2	2025	19	24	1862	111	10	1	97	0	"journal of crohns and colitis"	8.7
+"Ethnicity and anthropometric deficits in children: A cross-sectional analysis of national survey data from 18 countries in sub-Saharan Africa"	0	2024	7	12	2142	141	4	1	36	1	"plos global public health"	2.5
+"Seed-specific expression of AtWRI1 enhanced the yield of cotton seed oil"	0	2024	7	7	1508	72	6	1	46	1	"scientific reports"	4.6
+"A neurotrophin functioning with a Toll regulates structural plasticity in a dopaminergic circuit"	0	2024	13	13	1692	96	10	1	147	1	"elife"	4.2
+"Potential of a newly isolated lytic bacteriophage to control Pseudomonas coronafaciens pv. garcae in coffee plants: Molecular characterization with in vitro and ex vivo experiments"	1	2025	8	11	1542	180	10	1	166	0	"enzyme and microbial technology"	3.7
+"New tools to monitor Pseudomonas aeruginosa infection and biofilms in vivo in C. elegans"	1	2024	15	17	2037	88	5	1	41	1	"frontiers in cellular and infection microbiology"	4.7
+"Multi-conflict islands are a widespread trend within Serratia spp."	1	2024	5	7	1122	66	9	1	93	1	"cell reports"	6.9
+"Looking beyond Popper: how philosophy can be relevant to ecology"	0	2025	16	29	1184	64	10	1	180	1	"oikos"	3
+"Intraspecific phenotypic differentiation by habitat depth in deep demersal fish species"	0	2024	6	6	1229	87	5	1	51	1	"frontiers in marine science"	5.8
+"Increased Transmission of Antibiotic Resistance Occurs in a Soil Food Chain under Pesticide Stress"	4	2024	7	15	1500	98	10	1	98	0	"environmental science and technology"	11.3
+"Structural basis of chiral wrap and T- segment capture by Escherichia coli DNA gyrase"	4	2024	7	9	1114	85	10	1	83	1	"proceedings of the national academy of sciences of the united states of america"	11.1
+"SIRT2 Inhibition by AGK2 Promotes Perinuclear Cytoskeletal Organisation and Reduces Invasiveness of MDA-MB-231 Triple-Negative Breast Cancer Cells in Confined In Vitro Models"	2	2024	6	6	1537	174	10	1	112	1	"cells"	6.6
+"Directed Mutagenesis for Arginine Substitution of a Phaseolus acutifolius Recombinant Lectin Disrupts Its Cytotoxic Activity"	2	2024	8	8	1200	124	10	1	46	1	"international journal of molecular sciences"	4.9
+"Functional characterization reveals the importance of Arabidopsis ECA4 and EPSIN3 in clathrin mediated endocytosis and wall structure in apical growing cells"	0	2025	10	10	1462	157	10	1	66	0	"new phytologist"	8.1
+"Invasive plants grow taller under experimental warming, but mediated effects of biotic interactions are species-specific"	2	2025	4	6	2146	120	6	1	50	1	"oikos"	3
+"Identification of cambium stem cell factors and their positioning mechanism"	3	2024	22	52	929	75	10	1	73	0	"science"	63.8
+"Nucleotidyltransferase toxin MenT extends aminoacyl acceptor ends of serine tRNAs to control Mycobacterium tuberculosis growth"	0	2024	12	12	1120	126	7	1	61	1	"nature communications"	15.7
+"Near-Term Forecasting of Terrestrial Mobile Species Distributions for Adaptive Management Under Extreme Weather Events"	0	2024	6	7	2042	118	10	1	99	1	"global change biology"	12
+"Bioengineering the Human Intestinal Mucosa and the Importance of Stromal Support for Pharmacological Evaluation In Vitro"	0	2024	4	5	1459	120	10	1	91	1	"cells"	6.6
+"A Model for Flux Rope Formation and Disconnection in Pseudostreamer Coronal Mass Ejections"	3	2024	6	7	1656	90	10	1	64	1	"astrophysical journal"	5.4
+"Non-Native, Non-Naturalised Plants Suffer Less Herbivory Than Native Plants Across European Botanical Gardens"	0	2024	19	23	1440	109	6	1	49	1	"diversity and distributions"	6
+"ZA-II-05, a novel NMDA-receptor antagonist reverses vanadium-induced neurotoxicity in Caenorhabditis elegans (C. elegans)"	0	2024	12	12	1955	121	10	1	115	1	"bmc neuroscience"	2.3
+"Assessing the feasibility of the GOTT (Gabapentinoid and Opioid Tapering Toolkit) in a primary care setting in North-East England"	0	2025	7	7	2350	129	2	1	20	1	"british journal of pain"	1.5
+"A DNA Origami Bubble Blower for Liposome Production"	0	2024	5	11	832	51	0	1	17	1	"acs omega"	4.3
+"Investigation into the significant role of dermal-epidermal interactions in skin ageing utilising a bioengineered skin construct"	2	2025	10	11	1328	128	4	1	46	1	"journal of cellular physiology"	4
+"CaMKIIα-TARPγ8 signaling mediates hippocampal synaptic impairment in aging"	0	2025	13	19	2220	74	10	1	61	1	"aging cell"	7.1
+"Genomic changes and stabilization following homoploid hybrid speciation of the Oxford ragwort Senecio squalidus"	0	2024	13	18	1742	111	10	1	119	1	"current biology"	7.3
+"BONCAT-iTRAQ Labelling Reveals Molecular Markers of Adaptive Responses in Toxoplasma gondii to Pyrimethamine Treatment"	0	2024	5	6	965	118	4	1	46	1	"pathogens"	3.3
+"Comparative Physiological, Biochemical, and Leaf Proteome Responses of Contrasting Wheat Varieties to Drought Stress"	3	2024	9	10	1612	116	10	1	92	1	"plantsbasel"	4.1
+"Deciphering the impact of PROM1 alternative splicing on human photoreceptor development and maturation"	1	2024	11	13	2078	102	10	1	53	1	"cell death and disease"	9.6
+"Cotton Bollworm (H. armigera) Effector PPI5 Targets FKBP17-2 to Inhibit ER Immunity and JA/SA Responses, Enhancing Insect Feeding"	5	2024	12	12	1362	129	10	1	110	1	"advanced science"	14.1
+"The role of landscape context in shaping bat assemblages in African cacao plantations"	3	2024	6	18	2186	85	10	1	94	1	"science of the total environment"	8
+"Improving wild animal welfare through contraception"	3	2024	3	5	1125	51	10	0	80	1	"bioscience"	5.3
+"An assessment of seasonal bait uptake by individual grey squirrels to develop a delivery system for oral contraceptives"	0	2024	7	8	2067	119	5	1	45	1	"pest management science"	4.2
+"Management strategies of translocated pondweed Monochoria hastata and its ecological and economic impacts"	0	2024	5	8	2256	105	7	1	68	0	"journal of environmental management"	8.4
+"Genetic and epigenetic reprogramming in response to internal and external cues by induced transposon mobilization in Moso bamboo"	1	2024	10	10	1376	128	8	1	76	0	"new phytologist"	8.1
+"Inducible auto-phosphorylation regulates a widespread family of nucleotidyltransferase toxins"	2	2024	9	9	1312	93	8	1	73	1	"nature communications"	15.7
+"Respiratory rates among rural Gambian children: a community-based cohort study"	0	2024	9	11	1671	78	5	1	39	1	"scientific reports"	4.6
+"Annual and Seasonal Patterns of Burned Area Products in Arctic-Boreal North America and Russia for 2001-2020"	2	2024	9	10	1890	108	10	1	136	1	"remote sensing"	4.1
+"Evaluation of a Synthetic Retinoid, Ellorarxine, in the NSC-34 Cell Model of Motor Neuron Disease"	1	2024	4	5	1423	97	9	0	30	1	"international journal of molecular sciences"	4.9
+"Modeling of Air Quality near Indian Informal Settlements Where Limited Local Monitoring Data Exist"	0	2024	8	11	1819	98	2	1	50	1	"atmosphere"	3.4
+"Ameliorative Role of Vitamin C against Cypermethrin Induced Oxidative Stress and DNA Damage in Labeo rohita (Hamilton, 1822) Using Single Cell Gel Electrophoresis"	3	2024	4	6	1538	162	10	1	70	1	"toxics"	4.1
+"Structure and rational engineering of the PglX methyltransferase and specificity factor for BREX phage defence"	4	2024	11	11	1207	110	10	1	77	1	"nature communications"	15.7
+"Semi-field evaluation of electrocuting eave tubes for the control of endophagic mosquitoes in south-east Tanzania"	1	2024	12	20	1497	113	7	1	58	1	"parasites and vectors"	3.5
+"Evaluation of the antibacterial properties of commonly used clays from deposits in central and southern Asia"	2	2024	8	11	1675	108	6	1	69	0	"clays and clay minerals"	2.1
+"Combinations of bacterial probiotics and yeast postbiotics influence fat deposition and growth in the nematode C. elegans"	0	2024	6	7	1577	121	3	1	39	1	"pharmanutrition"	2.4
+"Insights into early animal evolution from the genome of the xenacoelomorph worm Xenoturbella bocki"	2	2024	20	27	1368	98	10	1	112	1	"elife"	4.2
+"Suppressed basal mitophagy drives cellular aging phenotypes that can be reversed by a p62-targeting small molecule"	18	2024	30	31	1110	114	9	1	65	1	"developmental cell"	8.7
+"Para-Hydroxycinnamic Acid Mitigates Senescence and Inflammaging in Human Skin Models"	2	2024	22	22	1224	84	10	1	51	1	"international journal of molecular sciences"	4.9
+"Biomimetic Plasmonic Nanophages by Head/Tail Self-Assembling: Gold Nanoparticle/Virus Interactions"	2	2024	12	15	1864	98	9	1	70	1	"acs nano"	16
+"Museum genomics provide insight into the extinction of a specialist North American warbler species"	2	2024	8	12	1109	98	9	1	78	1	"scientific reports"	4.6
+"One His, two His...the emerging roles of histidine in cellular nickel trafficking"	2	2024	3	3	895	81	10	1	88	0	"journal of inorganic biochemistry"	3.2
+"Pre-eradication updated seabird survey including new records on Amsterdam Island, southern Indian Ocean"	0	2024	8	8	1058	103	4	1	63	0	"polar biology"	1.6
+"Cuttlefish adopt disruptive camouflage under dynamic lighting"	2	2024	4	6	1515	61	8	1	61	1	"current biology"	7.3
+"Evaluation of the Leishmania Inositol Phosphorylceramide Synthase as a Drug Target Using a Chemical and Genetic Approach"	5	2024	15	16	1377	120	9	1	67	1	"acs infectious diseases"	3.8
+"The molecular basis of tRNA selectivity by human pseudouridine synthase 3"	7	2024	17	25	1049	73	10	1	89	1	"molecular cell"	16.6
+"Phage anti-CRISPR control by an RNA- and DNA-binding helix-turn-helix protein"	8	2024	17	38	1389	77	10	1	59	0	"nature"	48.5
+"Factors influencing European river lamprey passage at a tidal river barrier"	2	2024	10	13	1337	75	10	1	75	0	"hydrobiologia"	2.5
+"Evolution and subfunctionalization of CIPK6 homologous genes in regulating cotton drought resistance"	11	2024	12	17	1212	100	10	1	72	1	"nature communications"	15.7
+"Bioengineering a plant NLR immune receptor with a robust binding interface toward a conserved fungal pathogen effector"	16	2024	13	19	1432	118	7	1	70	1	"proceedings of the national academy of sciences of the united states of america"	11.1
+"A predictive model for ethylene-mediated auxin and cytokinin patterning in the Arabidopsis root"	9	2024	6	8	1712	95	10	1	70	1	"plant communications"	4.5
+"Venom gland organogenesis in the common house spider"	1	2024	4	5	1364	52	7	1	53	1	"scientific reports"	4.6
+"Concussion-Related Biomarker Variations in Retired Rugby Players and Implications for Neurodegenerative Disease Risk: The UK Rugby Health Study"	2	2024	12	23	2228	143	8	1	81	1	"international journal of molecular sciences"	4.9
+"Germ fate determinants protect germ precursor cell division by reducing septin and anillin levels at the cell division plane"	1	2024	11	13	1090	124	10	1	148	1	"molecular biology of the cell"	2.7
+"The Novel Cytokine Interleukin-41/Meteorin-like Is Reduced in Diffuse Systemic Sclerosis"	0	2024	3	3	1050	88	3	0	31	1	"cells"	6.6
+"Timut Pepper Extract Slows Age-Dependent Decline of Mobility and Collagen Loss and Promotes Longevity"	0	2024	7	8	1182	101	4	1	57	1	"nutrients"	5
+"Regulation of Proline Accumulation and Protein Secretion in Sorghum under Combined Osmotic and Heat Stress"	5	2024	6	6	1475	106	10	1	122	1	"plantsbasel"	4.1
+"The complex hexaploid oil-Camellia genome traces back its phylogenomic history and multi-omics analysis of Camellia oil biosynthesis"	14	2024	23	25	1790	132	10	1	84	1	"plant biotechnology journal"	10.5
+"Rapid genotyping of Toxoplasma gondii isolates via Nanopore-based multi-locus sequencing"	0	2024	2	2	1345	88	4	1	36	1	"amb express"	3.3
+"Global shortfalls in documented actions to conserve biodiversity"	22	2024	6	11	1640	64	3	1	74	1	"nature"	48.5
+"Modeling of Intracellular Taurine Levels Associated with Ovarian Cancer Reveals Activation of p53, ERK, mTOR and DNA-Damage-Sensing-Dependent Cell Protection"	2	2024	23	24	1814	157	7	1	51	1	"nutrients"	5
+"Inheritance of Resistance to Chickpea Fusarium Wilt Disease (Fusarium oxysporum f. sp. ciceris Race 2) in a Wide-Cross Cicer arietinum x Cicer reticulatum Mapping Family"	2	2024	5	5	1332	169	6	1	55	1	"genes"	2.8
+"Genomic and taxonomic evaluation of 38 Treponema prophage sequences"	1	2024	5	5	1499	67	9	1	78	1	"bmc genomics"	4.2
+"Inhibition of PDIs Downregulates Core LINC Complex Proteins, Promoting the Invasiveness of MDA-MB-231 Breast Cancer Cells in Confined Spaces In Vitro"	0	2024	12	12	1501	149	10	1	86	1	"cells"	6.6
+"The first intron of ARF7 is required for expression in root tips"	0	2024	6	8	1004	64	10	1	58	1	"iscience"	4.1
+"Drought response revealed by chromatin organization variation and transcriptional regulation in cotton"	0	2024	11	11	1751	102	4	1	64	1	"bmc biology"	4.5
+"Cryo-EM structures of the human Elongator complex at work"	11	2024	17	23	1278	57	6	1	77	1	"nature communications"	15.7
+"An atlas of spider development at single-cell resolution provides new insights into arthropod embryogenesis"	4	2024	15	18	2067	107	10	1	124	1	"evodevo"	3.6
+"Leopard density and determinants of space use in a farming landscape in South Africa"	2	2024	6	10	1444	84	10	1	93	1	"scientific reports"	4.6
+"Domestication constrains the ability of dogs to convey emotions via facial expressions in comparison to their wolf ancestors"	1	2024	2	2	1474	124	10	1	121	1	"scientific reports"	4.6
+"Platform-directed allostery and quaternary structure dynamics of SAMHD1 catalysis"	3	2024	10	14	1391	81	10	1	89	1	"nature communications"	15.7
+"Spatial variation in spring arrival patterns of Afro-Palaearctic bird migration across Europe"	2	2024	10	11	2152	93	9	1	58	1	"global ecology and biogeography"	6
+"Carotenoid skin ornaments as flexible indicators of male foraging behavior in a marine predator: Variation among Mexican colonies of brown booby (Sula leucogaster)"	1	2024	11	12	1695	163	10	1	50	1	"marine biology"	2.1
+"Dependence of nucleosome mechanical stability on DNA mismatches"	1	2024	6	17	1404	63	10	1	50	1	"elife"	4.2
+"SUMO protease FUG1, histone reader AL3 and chromodomain protein LHP1 are integral to repeat expansion-induced gene silencing in Arabidopsis thaliana"	8	2024	23	25	1758	148	8	1	53	0	"nature plants"	13.6
+"Comparison of photodamage in non-pigmented and pigmented human skin equivalents exposed to repeated ultraviolet radiation to investigate the role of melanocytes in skin photoprotection"	4	2024	4	5	1976	184	10	1	102	1	"frontiers in medicine"	3.5
+"PRPF8-mediated dysregulation of hBrr2 helicase disrupts human spliceosome kinetics and 5<acute accent>-splice-site selection causing tissue-specific defects"	5	2024	32	40	1218	156	10	1	47	1	"nature communications"	15.7
+"Evaluating the performance of key ERA-Interim, ERA5 and ERA5-Land climate variables across Siberia"	15	2024	3	5	1860	98	1	1	42	1	"international journal of climatology"	2.8
+"Looking across the gap: Understanding the evolution of eyes and vision among insects"	5	2024	2	2	1835	84	7	0	109	1	"bioessays"	2.7
+"The effect of physical barriers under a raised house on mosquito entry: an experimental study in rural Gambia"	1	2024	7	10	1942	109	8	1	30	1	"malaria journal"	3
+"Microclimate, an important part of ecology and biogeography"	46	2024	97	107	1924	59	10	1	228	1	"global ecology and biogeography"	6
+"Local climate and vernalization sensitivity predict the latitudinal patterns of flowering onset in the crop wild relative Linum bienne Mill."	2	2024	5	7	2302	140	10	1	96	1	"annals of botany"	3.6
+"Invasion risk of the currently cultivated alien flora in southern Africa is predicted to decline under climate change"	0	2024	14	25	1802	117	6	1	73	1	"ecography"	4.8
+"Methionine biosynthetic genes and methionine sulfoxide reductase A are required for Rhizoctonia solani AG1-IA to cause sheath blight disease in rice"	3	2024	5	6	1408	148	0	1	59	1	"microbial biotechnology"	5.2
+"Cell Senescence-Independent Changes of Human Skin Fibroblasts with Age"	5	2024	11	11	1071	70	10	1	58	1	"cells"	6.6
+"The transcription factor RhMYB17 regulates the homeotic transformation of floral organs in rose (Rosa hybrida) under cold stress"	4	2024	10	10	1504	128	10	1	78	1	"journal of experimental botany"	5.7
+"The WY Domain of an RxLr Effector Drives Interactions with a Host Target Phosphatase to Mimic Host Regulatory Proteins and Promote Phytophthora infestans Infection"	2	2024	6	9	1659	163	1	1	31	1	"molecular plantmicrobe interactions"	3.2
+"Introduced species infiltrate recent stages of succession after glacial retreat on sub-Antarctic South Georgia"	2	2024	5	10	1602	110	0	1	92	1	"neobiota"	3
+"Evolution of compound eye morphology underlies differences in vision between closely related Drosophila species"	5	2024	13	15	1893	111	5	1	77	1	"bmc biology"	4.5
+"Mammal responses to global changes in human activity vary by trophic group and landscape"	29	2024	221	259	1130	88	6	1	57	1	"nature ecology and evolution"	14.5
+"Sox21b underlies the rapid diversification of a novel male genital structure between Drosophila species"	7	2024	5	5	1777	103	10	1	79	1	"current biology"	7.3
+"SUMOylation of OsPSTOL1 is essential for regulating phosphate starvation responses in rice and Arabidopsis"	4	2024	9	9	2069	106	3	1	30	1	"frontiers in plant science"	4.8
+"Exo84c-regulated degradation is involved in the normal self-incompatible response in Brassicaceae"	6	2024	7	17	1006	97	10	1	53	1	"cell reports"	6.9
+"Primary Ciliary Dyskinesia and Retinitis Pigmentosa: Novel RPGR Variant and Possible Modifier Gene"	0	2024	14	29	1352	98	7	1	52	1	"cells"	6.6
+"Carbon Monoxide Alleviates Salt-Induced Oxidative Damage in Sorghum bicolor by Inducing the Expression of Proline Biosynthesis and Antioxidant Genes"	5	2024	7	9	2001	148	10	1	94	1	"plantsbasel"	4.1
+"Genomics of post-bottleneck recovery in the northern elephant seal"	9	2024	14	17	1269	66	8	1	62	1	"nature ecology and evolution"	14.5
+"The origin and speciation of orchids"	58	2024	47	57	1350	36	10	1	101	1	"new phytologist"	8.1
+"Plant invasion and naturalization are influenced by genome size, ecology and economic use globally"	20	2024	14	25	1519	98	9	1	97	1	"nature communications"	15.7
+"Ancient and modern DNA track temporal and spatial population dynamics in the European fallow deer since the Eemian interglacial"	1	2024	12	12	1399	127	4	1	46	1	"scientific reports"	4.6
+"A transcriptomic time-series reveals differing trajectories during pre-floral development in the apex and leaf in winter and spring varieties of Brassica napus"	0	2024	6	11	1448	159	10	1	96	1	"scientific reports"	4.6
+"An in vitro model to study immune activation, epithelial disruption and stromal remodelling in inflammatory bowel disease and fistulising Crohn's disease"	4	2024	3	5	1536	153	7	1	74	1	"frontiers in immunology"	5.9
+"Structural changes caused by selective logging undermine the thermal buffering capacity of tropical forests"	6	2024	8	11	1783	107	10	1	73	1	"agricultural and forest meteorology"	5.7
+"Clemastine/tamoxifen hybrids as easily accessible antileishmanial drug leads"	4	2024	6	7	1272	76	6	1	35	1	"organic and biomolecular chemistry"	2.7
+"Limited ecological opportunity influences the tempo of morphological evolution in birds"	3	2024	6	7	1374	87	10	1	77	1	"current biology"	7.3
+"Mutualisms drive plant trait evolution beyond interaction-related traits"	5	2024	5	5	1094	72	10	1	66	1	"ecology letters"	7.9
+"The Oncogenic Lipid Sphingosine-1-Phosphate Impedes the Phagocytosis of Tumor Cells by M1 Macrophages in Diffuse Large B Cell Lymphoma"	3	2024	12	27	2330	134	10	1	80	1	"cancers"	4.4
+"Mitophagy in plants: Emerging regulators of mitochondrial targeting for selective autophagy"	6	2025	3	3	3303	91	10	0	44	1	"journal of microscopy"	1.9
+"Spider venom neurotoxin based bioinsecticides: A novel bioactive for the control of the Asian citrus psyllid Diaphorina citri (Hemiptera)"	2	2024	9	8	1702	137	10	1	66	1	"toxicon"	2.4
+"Phosphorylation of AGO1a by MAP kinases is required for miRNA mediated resistance against Xanthomonas oryzae pv. oryzae infection in rice"	4	2024	6	9	1395	137	10	1	79	0	"plant science"	4.1
+"Dynamic visual noise has limited influence on the habitat selection and behavioural activity of crustaceans and cephalopods"	2	2024	3	4	1718	123	3	1	46	1	"ethology"	1.4
+"Plant pathogenic bacterium Ralstonia solanacearum can rapidly evolve tolerance to antimicrobials produced by Pseudomonas biocontrol bacteria"	1	2024	3	7	1763	140	6	1	51	1	"journal of evolutionary biology"	2.3
+"Unfamiliarity generates costly aggression in interspecific avian dominance hierarchies"	1	2024	4	4	1693	86	8	1	59	1	"nature communications"	15.7
+"Convergence in carnivorous pitcher plants reveals a mechanism for composite trait evolution"	11	2024	7	9	824	91	4	1	45	1	"science"	63.8
+"Host movement dominates the predicted effects of climate change on parasite transmission between wild and domestic mountain ungulates"	1	2024	7	7	1403	133	10	1	55	1	"royal society open science"	2.9
+"Bioprinted autologous human skin equivalents for in vitro testing of therapeutic antibodies"	2	2024	6	10	1821	91	0	1	38	1	"international journal of bioprinting"	6.5
+"Generation of tools for expression and purification of the phage-encoded Type I restriction enzyme inhibitor, Ocr"	1	2024	5	5	1059	113	7	1	27	1	"microbiologysgm"	3.5
+"A Non-Functional Carbon Dioxide-Mediated Post-Translational Modification on Nucleoside Diphosphate Kinase of Arabidopsis thaliana"	1	2024	3	4	891	129	5	1	39	1	"international journal of molecular sciences"	4.9
+"Exploring novel North Water Polynya ecosystems under climate change"	2	2024	4	5	1981	67	10	1	145	1	"plos climate"	5.1
+"Molecular Characterization and Genome Mechanical Features of Two Newly Isolated Polyvalent Bacteriophages Infecting Pseudomonas syringae pv. garcae"	2	2024	6	8	1437	147	10	1	130	1	"genes"	2.8
+"Convolutional Neural Networks Facilitate River Barrier Detection and Evidence Severe Habitat Fragmentation in the Mekong River Biodiversity Hotspot"	11	2024	11	23	2020	147	9	1	78	1	"water resources research"	5
+"Efficient data collection for camera trap-based density estimation: A preliminary assessment"	0	2024	4	9	1917	92	5	1	65	1	"ecological solutions and evidence"	2.6
+"Synergistic interplay of redox homeostasis and polysaccharide synthesis promotes cotton fiber elongation"	4	2024	8	8	2187	104	10	1	67	0	"plant journal"	5.7
+"DeepCanola: Phenotyping brassica pods using semi-synthetic data and active learning"	0	2025	8	9	1440	83	1	1	44	0	"computers and electronics in agriculture"	15.1
+"PglZ from Type I BREX phage defence systems is a metal-dependent nuclease that forms a sub-complex with BrxB"	0	2025	12	13	1455	108	0	1	44	0	"nucleic acids research"	13.1
+"Widespread and strong impacts of river fragmentation by anthropogenic barriers on fishes in the Mekong River Basin"	0	2025	10	13	1459	114	9	1	99	0	"communications earth and environment"	8.9
+"Mutant p53 induces SH3BGRL expression to promote cell engulfment"	0	2025	14	15	1690	64	5	1	45	0	"cell death discovery"	7
+"The foraging distribution and habitat use of chick-rearing snow petrels from two colonies in Dronning Maud Land, Antarctica"	0	2025	10	11	1716	123	10	1	96	0	"marine biology"	2.1
+"Multi-Species Impacts of Invasive Opuntia Cacti on Mammal Habitat Use"	0	2025	6	8	983	69	5	1	65	0	"ecology letters"	7.9
+"Impact of indigenous vs. cultivated microalgae strains on biomass accumulation, microbial community composition, and nutrient removal in algae-based dairy wastewater treatment"	4	2025	8	12	1149	175	3	1	50	0	"bioresource technology"	20.7
+"Opportunities and challenges for monitoring terrestrial biodiversity in the robotics age"	0	2025	120	122	1617	88	2	1	79	0	"nature ecology and evolution"	14.5
+"Multimorbidity Through the Lens of the Eye: Pathogenic Variants for Multiple Systemic Disorders Found in an Autosomal Dominant Congenital Cataract Cohort"	0	2025	7	10	1547	153	2	1	50	0	"genes"	2.8
+"Spatiotemporal Dynamics of Non-Ecological Speciation in Rubyspot Damselflies (Hetaerina spp.)"	0	2025	9	10	3909	93	10	1	113	1	"molecular ecology"	4.5
+"Profiling Serine Hydrolases in the Leishmania Host-Pathogen Interactome Using Cell-Permeable Activity-Based Fluorophosphonate Probes"	0	2025	8	9	1537	132	8	1	80	0	"chembiochem"	2.8
+"Stress-coping styles are associated with energy budgets and variability in energy management strategies in a capital breeder"	0	2025	3	3	1566	124	10	1	85	0	"proceedings of the royal society bbiological sciences"	3.5
+"RAPID LEAF FALLING 1 facilitates chemical defoliation and mechanical harvesting in cotton"	0	2025	16	16	1792	89	9	1	68	0	"molecular plant"	24.1
+"Motion After-Effects Induced by Dynamic Illumination in Crab Vision"	0	2025	3	4	1585	67	10	1	48	0	"ecology and evolution"	2.3
+"The Overexpression of Collagen Receptor DDR1 is Associated With Chromosome Instability and Aneuploidy in Diffuse Large B-Cell Lymphoma"	0	2025	23	38	1253	134	10	1	59	0	"journal of cellular and molecular medicine"	4.2
+"Necessity for modeling hormonal crosstalk in arabidopsis root development?"	0	2025	4	6	786	74	10	0	104	1	"trends in plant science"	18.2
+"Single-cell transcriptomics reveal how root tissues adapt to soil stress"	4	2025	16	25	1011	72	7	1	61	0	"nature"	48.5
+"New imaging tools reveal live cellular collagen secretion, fibril dynamics and network organisation"	0	2025	9	9	1440	99	7	1	46	1	"scientific reports"	4.6
+"Drug and siRNA screens identify ROCK2 as a therapeutic target for ciliopathies"	1	2025	17	21	1383	78	10	1	82	0	"communications medicine"	6.3
+"Reassessing niche partitioning in MacArthur's warblers: foraging behaviour, morphology and diet differentiation in a phylogenetic context"	0	2025	7	10	1316	137	10	1	60	0	"biology letters"	3
+"A panoramic view of cotton resistance to Verticillium dahliae: From genetic architectures to precision genomic selection"	0	2025	31	48	1917	120	4	1	70	1	"imeta"	33.2
+"Change in matrilineal structure over time in an isolated population of sperm whales"	0	2025	18	25	1570	83	10	1	89	0	"marine ecology progress series"	2.1
+"A Comparative Study of a Potent CNS-Permeable RARβ-Modulator, Ellorarxine, in Neurons, Glia and Microglia Cells In Vitro"	0	2025	7	8	1511	120	7	1	55	1	"international journal of molecular sciences"	4.9
+"Impacts of N-(n-Butyl)thiophosphoric triamide (NBPT) on the physicochemical properties of milk protein isolate (MPI) dispersions: A study on micelle integrity"	0	2025	13	15	1356	158	10	1	79	0	"food structurenetherlands"	5.6
+"How Can China's Carbon Emissions Trading Pilot Improve New Quality Productivity?"	1	2025	4	4	1123	80	3	1	68	0	"sustainability"	3.3
+"MDF Regulates a Network of Auxin-Dependent and Auxin-Independent Pathways of Adventitious Root Regeneration in Arabidopsis"	0	2025	7	7	1565	122	8	1	53	0	"plant direct"	2.3
+"Structural and functional characterization of the extended-diKH domain from the antiviral endoribonuclease KHNYN"	0	2025	11	14	1526	112	8	1	80	1	"journal of biological chemistry"	3.9
+"Integration of multi-omics data and deep phenotyping provides insights into responses to single and combined abiotic stress in potato"	3	2025	27	33	1865	133	10	1	104	0	"plant physiology"	6.9
+"Cue combination and individual differences during weight judgements using familiar and newly learned cues"	0	2025	5	5	1371	105	4	1	29	0	"scientific reports"	4.6
+"The Role of Migration in the Change of Northern Hemisphere Vegetation for the Past 50,000 Years"	1	2025	5	9	2075	95	10	1	50	0	"journal of biogeography"	3.6
+"Modelling impacts of infrastructure and climatic factors on reindeer forage availability in winter"	0	2025	2	3	1749	98	10	1	82	1	"environmental impact assessment review"	11.2
+"Island geography drives evolution of rattan palms in tropical Asian rainforests"	2	2025	15	20	1000	79	10	1	133	0	"science"	63.8
+"Effect of a novel house (Star home) and toilet design on domestic fly densities in rural Tanzania"	0	2025	10	14	1986	97	1	1	22	1	"parasites and vectors"	3.5
+"Development and patterning of a highly versatile visual system in spiders"	2	2025	14	18	1365	73	8	1	76	1	"proceedings of the royal society bbiological sciences"	3.5
+"Modularity of Zorya defense systems during phage inhibition"	0	2025	11	12	1174	59	4	1	66	1	"nature communications"	15.7
+"Postglacial Recolonization of the Southern Ocean by Elephant Seals Occurred From Multiple Glacial Refugia"	0	2025	23	32	1188	105	10	1	73	1	"global change biology"	12
+"The introduced and invasive flora of Bermuda"	0	2025	2	2	1662	44	0	1	55	1	"biological invasions"	2.6
+"Conservation Challenges for Threatened Indian Flapshell Turtle Lissemys punctata (Lacépède, 1788) in the Largest Wetland of Bangladesh"	0	2025	6	6	1787	134	1	1	63	0	"aquatic conservationmarine and freshwater ecosystems"	2.2
+"Past conservation efforts reveal which actions lead to positive outcomes for species"	1	2025	8	9	1758	84	6	1	76	1	"plos biology"	7.2
+"Dynamic Assembly of Pentamer-Based Protein Nanotubes"	0	2025	7	9	1334	52	8	1	65	1	"acs nano"	16
+"Complexity of the lichen symbiosis revealed by metagenome and transcriptome analysis of Xanthoria parietina"	0	2025	12	17	1442	107	10	1	142	1	"current biology"	7.3
+"Expanding protected area coverage for migratory birds could improve long-term population trends"	0	2025	14	20	1382	95	8	1	80	1	"nature communications"	15.7
+"Molecular basis of foreign DNA recognition by BREX anti-phage immunity system"	3	2025	13	15	974	77	8	1	82	1	"nature communications"	15.7
+"Nanostructured Lipid Carrier for Intracellular Delivery of a Bis(pyridine-2-carboxamidine) DNA Minor Groove Binder Active against Leishmania"	1	2025	8	10	1326	140	7	1	65	1	"acs omega"	4.3
+"What is favourable conservation status?: A systematic map protocol"	0	2025	5	5	1520	66	0	1	35	1	"environmental evidence"	5.2
+"Mitigating bias in long-term terrestrial ecoacoustic studies"	1	2025	13	16	1653	60	2	1	50	1	"journal of applied ecology"	4.8
+"Bacteria encode post-mortem protein catabolism that enables altruistic nutrient recycling"	0	2025	7	8	1347	89	5	1	39	1	"nature communications"	15.7
+"Aberrant fumarate metabolism links interferon release in diffuse systemic sclerosis"	7	2025	2	2	1886	83	4	0	31	0	"journal of dermatological science"	4
+"The ER-PM interaction is essential for cytokinesis and recruits the actin cytoskeleton through the SCAR/WAVE complex"	0	2025	13	20	1658	116	10	1	61	1	"proceedings of the national academy of sciences of the united states of america"	11.1
+"Multiple carbamylation events are required for differential modulation of Cx26 hemichannels and gap junctions by CO2"	1	2025	9	9	1648	116	9	1	47	1	"journal of physiologylondon"	4.4
+"Heterochrony in orthodenticle expression is associated with ommatidial size variation between Drosophila species"	0	2025	15	21	1882	112	10	1	86	1	"bmc biology"	4.5
+"Simple accessible clemastine fumarate analogues as effective antileishmanials"	0	2025	11	13	517	77	1	1	25	1	"rsc medicinal chemistry"	3.4
+"A role for proprioceptors in sngception"	1	2025	10	15	989	39	10	1	56	1	"science advances"	12.5
+"Restoring riparian habitats for benefits to biodiversity and human livelihoods: a systematic map protocol for riparian restoration approaches in the tropics"	2	2025	6	6	2405	156	2	1	34	1	"environmental evidence"	5.2
+"Community responses to a novel house design: A qualitative study of \"Star Homes\" in Mtwara, southeastern Tanzania"	1	2025	14	22	1741	113	1	1	51	1	"plos one"	2.6
+"A metal-trap tests and refines blueprints to engineer cellular protein metalation with different elements"	4	2025	7	14	1141	105	10	1	70	1	"nature communications"	15.7
+"Quantifying the Evolutionary Dynamics of Structure and Content in Closely Related E. coli Genomes"	1	2025	3	6	1297	97	4	1	49	1	"molecular biology and evolution"	5.3
+"Investigation of functional additives in chitosan-based edible coatings and their impact on physicochemical, bioactive, and microbial stability of orange-fleshed sweet potatoes (OFSP) during storage"	1	2025	12	12	1769	198	10	1	82	1	"scientia horticulturae"	4.2
+"Using Large Language Models to Assist Antimicrobial Resistance Policy Development: Integrating the Environment into Health Protection Planning"	2	2025	8	15	1495	142	0	1	35	0	"environmental science and technology"	11.3
+"Meta-analyses of Culex blood-meals indicates strong regional effect on feeding patterns"	2	2025	7	8	1821	87	6	1	45	1	"plos neglected tropical diseases"	3.4
